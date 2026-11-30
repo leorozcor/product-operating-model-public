@@ -157,6 +157,8 @@ Escalation is an exercise of ownership, not its abdication.
 **6.2 AI expands "could" faster than it resolves "should"** (hypothesis). When building gets cheaper, choosing badly gets more expensive. The old constraints were a brake on bad decisions. The hard problem becomes knowing what to build, not building it.
 *In this model:* the agents challenge choices and evidence; they don't generate roadmaps.
 
+**Customer absorption capacity** (hypothesis). As the cost of building decreases, the capacity of customers to understand, adopt and benefit from change may become a limiting condition. Individually valuable features can collectively impose excessive cognitive and adaptation costs. Optimise for customer value and time, not the rate of release.
+
 **6.3 Remove friction, keep the effort** (hypothesis). AI should remove the friction that blocks learning, not the effort through which learning happens.
 *In this model:* agents never write a team's OKRs or a strategy for them. They ask questions, run checks and draft notes that people then own.
 

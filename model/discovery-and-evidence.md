@@ -20,4 +20,6 @@ An initiative is a **hypothesis about how to move an outcome**. Delivery can be 
 
 A harmful or misleading test is worse than a delayed test. If a broken user journey would make customers reject an otherwise good idea, fix the test before drawing a conclusion. For major launches, agree the scoreboard and guardrails before release and check the full product lifecycle afterwards, including support, maintenance, adoption and retirement.
 
+Before release, consider the cumulative burden of recent and planned changes on affected customer segments. Where material, observe task completion, adoption, errors, support demand and customer feedback. Sequence, simplify or remove changes when their combined burden outweighs their value.
+
 *Credits: see `sources.md`.*
