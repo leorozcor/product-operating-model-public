@@ -14,8 +14,14 @@ Before introducing OKRs or changing teams, spend a few weeks learning how decisi
 - Who decides what a team works on? Who can stop it?
 - Where do priorities really come from: strategy, sales escalations, the loudest customer, the last incident?
 - Which decisions are reversible and treated as irreversible, or the other way round?
-- Do teams talk about risks and trade-offs (value, usability, feasibility, viability; short term against long term; customer requests against vision), or only about scope, dates and people? Only the second means they are running projects (belief 3.4).
+- Do teams talk about risks and trade-offs (value, usability, feasibility, viability; short term against long term; customer requests against vision), or only about scope, dates and people? If only the latter, investigate whether project constraints govern even uncertain product investments (belief 3.4).
 - Do the product managers mostly relay requests and manage delivery, or do they decide what is worth building? Which of these is coached today, and by whom (belief 2.11)?
+
+**Which layer needs coaching?** (belief 2.11)
+- Execution: can teams deliver reliably, collaborate and shorten feedback cycles? Observe actual work and impediments, not adherence to a method.
+- Product judgment: can teams explain why a bet matters, gather evidence and independently change or stop work? Ask for a recent decision and its evidence.
+- Organisational conditions: who can change priorities, funding, incentives and decision rights? What happened when a team needed management to remove a systemic blocker?
+- Select the intervention that addresses the limiting condition, not three parallel programmes by default. Agree an internal owner and what would count as progress: changed decisions and behaviours, relevant outcome evidence, and practice sustained without the coach. Distinguish contribution from causation; do not infer success from workshops, OKRs introduced or rituals alone.
 
 **The five conditions for autonomy** (belief 2.3), per team
 - Autonomy: can the team choose how to solve the problem?

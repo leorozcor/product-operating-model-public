@@ -2,7 +2,7 @@
 
 *Serves: 2.8 leadership is enabling; 3.9 teams are self-contained, cross-functional and accountable.*
 
-This page sits outside the loop. The loop improves how teams decide and learn; this page is about how the people in product grow. Use it as input when a company writes or revises a career ladder, not as a ladder in itself. It is Luis Orozco's own material, restated from his 2025 talk on product leadership and product manager development (see `sources.md`).
+This page sits outside the loop. The loop improves how teams decide and learn; this page is about how the people in product grow. Use it as input when a company writes or revises a career ladder, not as a ladder in itself. The competency areas and individual-contributor career-step material were developed jointly by Luis Orozco and product colleagues and subsequently presented in his 2025 talk on product leadership and product manager development. The leadership-altitude formulation is Luis's. This is a paraphrase, not the original corporate ladder (see `sources.md`).
 
 ## Competency areas
 
