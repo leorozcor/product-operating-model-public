@@ -12,6 +12,13 @@ An initiative is a **hypothesis about how to move an outcome**. Delivery can be 
 4. **Agree what would change your mind before seeing results.** What result supports the bet, weakens it or leaves it unresolved? Name measurement limitations, relevant segments and guardrails. Correlation or a convenient proxy is not automatically causal proof.
 5. **Make an explicit next decision.** Continue, change, stop or gather better evidence. Record who made that decision, what evidence it used and what remains uncertain.
 
+Prioritise missing information by its ability to change the next decision and the consequences of being wrong. Do not gather information merely because it is available.
+
+## Compare like with like
+
+- **Compare cohorts at the same age.** Customers or partners who joined at different times sit at different points of the same curve: a 3-month rate and an 18-month target are two points on one curve, not a gap. Compare cohorts at the same age.
+- **A rate matures only after its window.** A 90-day rate for this term's cohort is known only 90 days after the cohort joined. Steer within a term on earlier milestones, and review mature cohorts at the term review.
+
 ## Put the learning where it will be used
 
 - **At gembas:** say what was tested, what was observed (with evidence grade), and which hypothesis changes next. Keep a link in `gembas/<date>-<team>.md`; no new experiment database is mandatory.

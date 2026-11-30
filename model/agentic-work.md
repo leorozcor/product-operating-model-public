@@ -79,6 +79,10 @@ test it against the original failure and a clean case.
 Do not accumulate rigid rules for isolated mistakes.
 A new rule can introduce new failure modes of its own.
 
+## Knowledge and deployment
+
+Separate knowledge portability from organisational deployability and absorption. Maintain canonical knowledge rather than duplicating it across AI tools. Before deployment, establish permitted tools, access, data boundaries, sponsorship and the organisation's ability to act on recommendations. Portability does not confer permission.
+
 ## Boundaries
 
 - Human ownership of strategy and OKRs is unchanged.
@@ -94,3 +98,9 @@ A new rule can introduce new failure modes of its own.
 Adapted conceptually from Saielle DaSilva's
 ProductTank Global talk (18 November 2026) and the
 public Dualtrack architecture. No source code imported.
+
+## Start with a non-critical team
+
+Pilot AI ways of working in a team whose work is not critical to operations, learn there, then roll out. The right team shape is still being discovered: some teams work as a few AI-assisted builders with design, engineering and product backgrounds, some around one strong builder, and some go back to their earlier shape. Expect to try more than one and to see which fits the people, the environment and the business.
+
+Watch cognitive load and context, not only output. Working with agents for long stretches is tiring, and teams that carry too much context in their heads burn out. Shared, maintained context (strategy, decisions, product principles) that agents can read reduces the load on people.

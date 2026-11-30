@@ -154,7 +154,7 @@ Escalation is an exercise of ownership, not its abdication.
 **6.1 AI is an amplifier** (hypothesis). It amplifies how good or bad an organisation already is. Without documentation, taste, vision and objectives it produces slop at scale.
 *What would count against it:* weak teams that get reliably better by adopting AI tools alone.
 
-**6.2 AI expands "could" faster than it resolves "should"** (hypothesis). When building gets cheaper, choosing badly gets more expensive. The old constraints were a brake on bad decisions. The hard problem becomes knowing what to build, not building it.
+**6.2 AI expands "could" faster than it resolves "should"** (hypothesis). When building gets cheaper, choosing badly gets more expensive. The old constraints were a brake on bad decisions. The hard problem becomes knowing what to build, not building it. It is also a limit on the customer's side: more changes than users can absorb raise their cognitive load, and they leave.
 *In this model:* the agents challenge choices and evidence; they don't generate roadmaps.
 
 **Customer absorption capacity** (hypothesis). As the cost of building decreases, the capacity of customers to understand, adopt and benefit from change may become a limiting condition. Individually valuable features can collectively impose excessive cognitive and adaptation costs. Optimise for customer value and time, not the rate of release.

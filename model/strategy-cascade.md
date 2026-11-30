@@ -17,6 +17,17 @@ Alongside, not inside:  operational health (health metrics, SLAs, BAU), monitore
 
 Every term objective names the strategy hypothesis it serves (`strategy_hypothesis` in `objectives.csv`). An objective that serves no hypothesis is an orphan: either the strategy is missing something or the objective is not strategic. Both are worth knowing.
 
+## Term guidance from management
+
+At the start of each term, before teams write OKRs, the management team gives them short written guidance: one page if that is enough, five at most. Product leadership drafts it with the technology lead; the management team edits and owns it. It replaces informal start-of-term direction; it is not another planning exercise. It covers:
+
+1. **Link to strategy:** which company objectives this term serves, and why now.
+2. **Bets:** three or four named bets, each with its share of the teams' attention.
+3. **What we won't do:** two or three explicit exclusions, each with its reason. Saying what is not a focus is as useful as saying what is.
+4. **Signals and horizon:** leading signals teams can move within the term, and the lagging results management will watch over a longer horizon. A bet that needs more than a term gets a learning commitment in measurable form and a continue, change or stop decision at the term review.
+
+Teams still write their own OKRs against the bets and choose their own solutions. The test of the guidance is whether it changed any choice.
+
 ## Up: from the work back to strategy
 
 1. **Gembas** surface learning and blockers every week to month. Management answers blockers before the next gemba.

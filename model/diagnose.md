@@ -34,6 +34,13 @@ Before introducing OKRs or changing teams, spend a few weeks learning how decisi
 - When did bad news last travel upward quickly? What happened to the person who brought it?
 - Are status reports mostly green? Are outcomes mostly missed anyway?
 
+**Mid-term visibility**
+- Between the start and the end of a term, where do leaders see risks to outcomes? If only at the term review, problems surface when it is too late to help (see `gemba-and-cadence.md`).
+
+**AI capability and appetite**
+- Which AI tools does the company allow, under which policies, and with which data? Can a tool be pointed at a shared repository, or is use limited to a closed assistant?
+- How much appetite is there for new ways of working with AI, and who decides? Deployment, not building, is usually the constraint (see `agentic-work.md`).
+
 **Measurement**
 - Can each team see what customers do with its product, or only what it ships? Who owns the data, and how long does a new metric take to appear?
 - Mark teams that can't measure their outcomes as not instrumented (`maturity.md`).

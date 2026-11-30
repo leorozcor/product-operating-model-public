@@ -38,6 +38,19 @@ Over enough cycles this speeds up learning and builds trust, because the team kn
 
 `bin/pom check` warns about these.
 
+## Gembas and demos are different conversations
+
+Demos make the product visible; gembas make the conditions of work visible. Don't merge them.
+
+| | Demo | Gemba |
+|---|---|---|
+| Question | What did we build or learn, and does it work for the customer? | How is the work going, and what do you need from us? |
+| Audience | Open: other teams, stakeholders, management | Small: the team and the leaders who can act on its blockers |
+| Place | Wherever the demo is | Where the team works |
+| Output | Shared learning and product decisions | Commitments by the leaders, followed up at the next gemba |
+
+A demo every sprint does not replace a gemba: it shows the product, not what stands in the team's way. Repeated gembas where leaders follow up on what they promised build psychological safety over time, because teams see that raising a problem gets help, not judgment.
+
 ## What a gemba is not
 
 - Not a status update for management. If people prepare slides, it has become one.
