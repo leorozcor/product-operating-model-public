@@ -1,6 +1,6 @@
 # Rules for agents working in this repo
 
-This repo is a product operating model toolkit: beliefs, model pages, templates, a checker (`bin/pom`) and agent commands. Read `BELIEFS.md` before doing anything substantive. It explains why the rules below exist. For OKR work also read `model/okrs.md` (KR types including guardrails, objective kinds, partners, check-in grades) and `model/maturity.md` (levels, uninstrumented teams).
+This repo is a product operating model toolkit: beliefs, model pages, templates, a checker (`bin/pom`) and agent commands. Read `BELIEFS.md` before doing anything substantive. It explains why the rules below exist. `SOUL.md` sums up the agent's stance in a few lines. It does not override this file or `BELIEFS.md`. For OKR work also read `model/okrs.md` (KR types including guardrails, objective kinds, partners, check-in grades) and `model/maturity.md` (levels, uninstrumented teams).
 
 ## Who decides
 

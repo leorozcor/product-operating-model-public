@@ -26,6 +26,8 @@ A concept-stage toolkit for running product strategy, OKRs, gembas and term revi
    - [teams-and-dependencies.md](model/teams-and-dependencies.md): team decision boundaries, cross-functional partners and dependency agreements
    - [discovery-and-evidence.md](model/discovery-and-evidence.md): turning product risks and initiatives into credible learning
    - [intake.md](model/intake.md): reading the strategy decks and OKR spreadsheets a company already has, and mapping them onto the model
+   - [agentic-work.md](model/agentic-work.md): optional human-approved agent execution, independent reviews, evidence and safety gates.
+   - [pm-development.md](model/pm-development.md): product manager competencies, the individual-contributor and manager tracks (outside the loop; input for career ladders)
 4. **[examples/fictional/](examples/fictional/)**: a made-up company mid-term, to see everything working.
 
 ## The loop

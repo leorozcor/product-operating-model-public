@@ -62,8 +62,24 @@ Decisions are where strategy, values and culture become concrete. A level can't 
 *In this model:* the management action log is the one place where management, not the team, is measured.
 
 **2.8 Leadership is enabling** (principle). A product leader's job is not coding, designing or even shaping individual products; it is enabling all of that. "It's like tending a garden, but you are also a plant": the leader's own behaviour is part of the culture being shaped. Gardeners still prune and replace, so empowerment is not endless patience. The test of an empowering organisation is whether it tolerates the gardener's timeframe under pressure.
+*Altitude by role* (heuristic): the higher the role, the further the leader works from the product itself. A group product manager gives guidance for a product. A head of product builds the people who build the product, and sets their direction. A director or chief product officer builds the systems, incentives and business strategy that build the people who build the product. A leader who keeps working one level down leaves their own level empty. See `model/pm-development.md`.
 
 **2.9 Credibility over formal authority** (heuristic). Progress across countries and functions depends more on shared direction and credibility than on formal authority. When dealing with dependencies: high integrity, always follow up, be open about your agenda, no politics.
+
+**2.10 Radical ownership requires reciprocal ownership**
+(principle). Taking ownership does not mean personally
+absorbing every unresolved organisational problem.
+Teams and leaders must exercise ownership at their
+respective levels of responsibility and authority.
+
+*In this model:* teams own outcomes, surface constraints
+and request support. Management owns the resolution of
+structural blockers and decisions beyond team authority.
+Escalation is an exercise of ownership, not its abdication.
+
+**2.11 Product coaching is not agile coaching** (hypothesis). A product coach helps teams build the right things: product strategy, understanding customers, and maximising customer and business value. An agile coach helps teams build things right: methods, teamwork and the agility of the development process. Both are useful, and they are not interchangeable. An organisation that tries to become product-led with agile coaching alone gets faster delivery of the same order-taking.
+*What would count against it:* teams that start choosing and dropping work on customer and business evidence after agile coaching alone, with no change in who decides what to build.
+*In this model:* the toolkit is product coaching. It works on strategy, OKRs, discovery and gembas, and leaves the delivery method to each team.
 
 ## 3. Product and outcomes
 
@@ -75,6 +91,7 @@ Decisions are where strategy, values and culture become concrete. A level can't 
 **3.3 Measure the customer's completed job** (principle). Measure what the customer actually came to do (make a deal, get paid, finish a task), not the convenient platform event (a listing, a lead, a click). Friction anywhere in that job is part of the product problem.
 
 **3.4 Product is innovation, and innovation is risk management** (principle). Product work manages uncertainty. Teams coach each other to reduce four risks before and during building: **value** (will they want it?), **usability** (can they use it?), **feasibility** (can we build it?) and **viability** (does it work for the business?). A fifth question is worth asking for consumer products: is it **lovable**?
+*Products trade risks; projects trade scope, time and resources* (heuristic). A project is managed through the triangle of scope, time, resources and quality. A product is managed through the four risks and two standing trade-offs: short-term gains against long-term strategy, and customer requests against vision. If a team's conversations are only about scope, dates and people, it is running projects, whatever its titles say. That is the usual sign of order-taking; `model/diagnose.md` asks about it.
 
 **3.5 Learning loops** (principle). Concept, build, measure, learn. The loop should be short enough that a team learns several times inside a term.
 

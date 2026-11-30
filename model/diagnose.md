@@ -14,6 +14,8 @@ Before introducing OKRs or changing teams, spend a few weeks learning how decisi
 - Who decides what a team works on? Who can stop it?
 - Where do priorities really come from: strategy, sales escalations, the loudest customer, the last incident?
 - Which decisions are reversible and treated as irreversible, or the other way round?
+- Do teams talk about risks and trade-offs (value, usability, feasibility, viability; short term against long term; customer requests against vision), or only about scope, dates and people? Only the second means they are running projects (belief 3.4).
+- Do the product managers mostly relay requests and manage delivery, or do they decide what is worth building? Which of these is coached today, and by whom (belief 2.11)?
 
 **The five conditions for autonomy** (belief 2.3), per team
 - Autonomy: can the team choose how to solve the problem?

@@ -39,6 +39,33 @@ Operational work is not put into OKRs by default, because a KR that only says "k
 
 A useful question in any review: how much of this team's capacity went to strategic, tactical and operational work last term, and is that the split leadership intended? (See belief 4.10, urgency displaces importance.)
 
+## Strategy quality check
+
+Use these questions when drafting or challenging a strategy.
+They are prompts for judgment, not a scoring framework.
+
+1. **Starting point:** What is true today, including inconvenient
+   facts, capabilities and constraints?
+2. **Strategic choice:** Which customers, problems and markets
+   are we choosing, and which are we excluding?
+3. **Differentiation:** Why would those customers choose us
+   over their alternatives? What makes our advantage durable?
+4. **Economics:** How does the customer value create or
+   protect business value? Which assumptions must hold?
+5. **Sequencing:** What is the smallest independently valuable
+   step towards the longer-term ambition?
+6. **Evidence:** What would indicate that our strategy is
+   working, failing or in need of revision?
+7. **Shared understanding:** Can the people expected to execute
+   the strategy explain its choices, trade-offs and rationale
+   in their own words?
+
+A strategy need not answer every question with certainty.
+Uncertainty should be explicit, owned and investigated.
+
+Do not confuse an ambitious goal, a roadmap, a prioritisation
+score or a list of initiatives with a strategy.
+
 ## Product strategy on one page
 
 `templates/product-strategy.md` uses five parts for each strategic theme: the problem, the business value, the user value, the leading indicators, and what comes first and next. Keep it to a page per theme.
