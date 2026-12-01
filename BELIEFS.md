@@ -135,6 +135,10 @@ Escalation is an exercise of ownership, not its abdication.
 *What would count against it:* a team at full utilisation that still improves its strategy term after term.
 *In this model:* the term review asks how much capacity went to planned outcomes, to urgent work and to learning.
 
+**4.11 How money flows decides what teams may learn** (principle). An annual project budget with a fixed scope, date and cost, reviewed on whether it finished on time, pays for outputs and checks completion, whatever the process is called. A team that learns in February that the customer doesn't want the thing has to re-pitch or keep building. Fund a team or an outcome area for the year instead. Leadership sets the outcomes and guardrails. Teams choose the route and change it when the evidence changes, without re-approval. Budget reviews ask what moved, not what shipped. And there is a real mechanism to stop work that isn't delivering. The fault lies in the system, not in finance. AI makes this urgent: when building is cheap, a once-a-year gate approves more projects, faster, and nothing asks whether they are still worth it (see 6.2).
+*What would count against it:* project-funded teams that regularly change course mid-year on evidence; or persistently funded teams that are never re-pointed or stopped, which shows the stop mechanism matters more than the funding unit.
+*In this model:* diagnosis asks what happens when a team learns it was wrong; the term review asks what moved and whether anything should stop.
+
 ## 5. Bets, launches and forecasting
 
 **5.1 Agree the scoreboard before launch** (heuristic). Decide which numbers will judge a launch before it ships, and who reads them.

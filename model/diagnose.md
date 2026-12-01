@@ -16,6 +16,8 @@ Before introducing OKRs or changing teams, spend a few weeks learning how decisi
 - Which decisions are reversible and treated as irreversible, or the other way round?
 - Do teams talk about risks and trade-offs (value, usability, feasibility, viability; short term against long term; customer requests against vision), or only about scope, dates and people? If only the latter, investigate whether project constraints govern even uncertain product investments (belief 3.4).
 - Do the product managers mostly relay requests and manage delivery, or do they decide what is worth building? Which of these is coached today, and by whom (belief 2.11)?
+- How does work get funded: as projects with a scope, date and cost, or as teams or outcome areas? When is the funding locked?
+- What happens when a team learns mid-year that a funded bet was wrong? Has anything funded been stopped, and who did it (belief 4.11)?
 
 **Which layer needs coaching?** (belief 2.11)
 - Execution: can teams deliver reliably, collaborate and shorten feedback cycles? Observe actual work and impediments, not adherence to a method.

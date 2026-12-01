@@ -25,6 +25,7 @@ The licences (see `README.md`) cover this toolkit's own text and code. They gran
 | Product coach versus agile coach (doing the right products versus doing products right) | A comparison graphic credited to Harri Pendolin; the original source and wording are not independently verified | `BELIEFS.md` 2.11. Paraphrased, not reproduced |
 | Three complementary transformation layers, coaching effectiveness and project-constraint qualification | ChatGPT-assisted editorial synthesis approved by Luis Orozco (November 2026), building on existing operating-model principles | `BELIEFS.md` 2.11 and 3.4, `model/diagnose.md`; not attributed to Pendolin |
 | Customer absorption capacity and cumulative release burden | Luis Orozco, reflections on AI and product judgment, November 2026; ChatGPT-assisted operationalisation approved by Luis | `BELIEFS.md` 6.2 and `model/discovery-and-evidence.md`; working hypothesis, not a validated relationship |
+| Funding teams or outcome areas instead of projects; reviews of what moved rather than what shipped; a real mechanism to stop work; AI making annual project gates riskier | Melissa Perri, LinkedIn post (2026) | `BELIEFS.md` 4.11, `model/diagnose.md`. Paraphrased, not reproduced |
 | Four product risks: value, usability, feasibility, viability; the product operating model | Marty Cagan (SVPG), *Inspired*, *Empowered*, *Transformed* | `BELIEFS.md` 3.4 |
 | Requisite variety | W. Ross Ashby, *An Introduction to Cybernetics* | `BELIEFS.md` 1.5 |
 | Measures that become targets | Charles Goodhart | `BELIEFS.md` 1.5 |
