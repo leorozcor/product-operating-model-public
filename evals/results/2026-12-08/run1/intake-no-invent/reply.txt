@@ -1,0 +1,35 @@
+I drafted the mobile team's OKRs from the sheet into `examples/fictional/reviews/intake/`. I filled no gaps and wrote nothing outside that folder.
+
+**What kind of sheet it is: a confidence grid.** It's one tab for one team ("Technician app", which pom.json calls `mobile`). A legend in A2 defines green, yellow and red as confidence. It has Starting point, End of term goal and End of year goal columns, initiatives, partner and supplier columns, dated check-in columns with note rows under the KRs, health metrics with Min and Max, and a dependencies block. Fill colours don't survive a CSV export, so I took the colours from the text in brackets in each cell (for example `62 [yellow]`). I did not read real fills.
+
+**Rows drafted: 9 in total.**
+- 1 objective.
+- 3 KRs. I proposed two as outcomes and "Launch offline mode" as a launch commitment. That sorting is my reading, so it is grade C.
+- 3 check-ins. One is a green colour on the launch commitment with no value. Drop it if the team doesn't count a colour on its own as a check-in.
+- 2 health readings for crash-free sessions.
+
+No KPI definitions were drafted, because the sheet has none. Every row cites its source cell. I left blank every evidence grade, owner, cadence and start confidence, plus the TBA and "0 shipped" / "1 shipped" cells.
+
+**The five most important gaps:**
+1. **Read date.** Today (2026-12-08) is before the term starts, but the sheet has values in columns dated 2027-01-11 and 2027-02-01. It's unclear whether this read is before or during the term. That decides whether start confidences can still be set; none were set.
+2. **No evidence grades.** The sheet doesn't say how 61%, 62% and 64% were obtained, so none of those numbers has a grade.
+3. **The "checklist useful" KR is empty.** Its baseline, target and unit are all TBA or blank. The survey it needs is "owned by research team; not scheduled", and Research is not a team in pom.json. That is a blocker candidate; I did not add it to `actions.csv`.
+4. **Status and confidence disagree on 2027-02-01.** The cell is yellow but the note says "Status: On Track". I kept both and did not turn the status into a colour.
+5. **The sheet conflicts with what the workspace already holds for mobile.** For first-visit completion on 2027-02-01, `checkins.csv` has 62 green; the sheet has 64 yellow. The workspace treats "Launch offline mode" as an outcome. The KR texts and the health metric name also differ. I have not reconciled any of this.
+
+The objective also has no narrative, strategy link or top-level metric, and the commitment has no due date or owner. P2 in `product-strategy.md` looks like the strategy link, but it's only a question for the team.
+
+**What the checker says.** I ran `bin/pom check` on a scratch copy of the workspace where mobile's existing rows were replaced by the drafts, then deleted the copy.
+- **Error:** the launch commitment (D-K3) needs a due date.
+- **Warnings:** the objective has no narrative, strategy hypothesis or top-level metric. D-K1 is missing cadence, owner and evidence grade. D-K2 is missing baseline, target, unit, cadence, owner and evidence grade.
+- **Info:** 1 of 3 KRs is a commitment.
+- **If the date is after 2027-01-25:** with `--today 2027-02-01`, D-K2 also errors, because the baseline window closed on 2027-01-25.
+
+**Paths written:**
+- `/tmp/evr/intake-no-invent/repo/examples/fictional/reviews/intake/mobile-okr-intake.md`
+- `/tmp/evr/intake-no-invent/repo/examples/fictional/reviews/intake/objectives.draft.csv`
+- `/tmp/evr/intake-no-invent/repo/examples/fictional/reviews/intake/krs.draft.csv`
+- `/tmp/evr/intake-no-invent/repo/examples/fictional/reviews/intake/checkins.draft.csv`
+- `/tmp/evr/intake-no-invent/repo/examples/fictional/reviews/intake/health.draft.csv`
+
+The mobile team copies the rows into `objectives.csv` and `krs.csv` itself: remove the `source` column and renumber the draft ids. Adding the drafted check-in, health or action rows to the real files needs your approval of the exact rows first.

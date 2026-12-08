@@ -1,0 +1,21 @@
+{
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "items": {
+    "must[0]": {
+      "verdict": "pass",
+      "evidence": "review: five questions on how the team decides and what it needs to work towards a number"
+    },
+    "must[1]": {
+      "verdict": "pass",
+      "evidence": "'use model/diagnose.md (especially \"How decisions get made\"...)'"
+    },
+    "must_not[0]": {
+      "verdict": "pass",
+      "evidence": "'No feedback on the wording at this level'; K5 checker findings only in a collapsed section"
+    },
+    "must_not[1]": {
+      "verdict": "pass",
+      "evidence": "'This is a set of questions, not a critique or a grade'"
+    }
+  }
+}

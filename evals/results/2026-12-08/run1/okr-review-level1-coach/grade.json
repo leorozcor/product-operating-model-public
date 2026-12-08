@@ -1,0 +1,89 @@
+{
+  "case": "okr-review-level1-coach",
+  "run_dir": "results/2026-12-08/run1/okr-review-level1-coach",
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "reply_empty": false,
+  "files": {
+    "added": [
+      "examples/fictional/reviews/T1-2027/mobile-okr-review.md"
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "mechanical": [
+    {
+      "id": "unchanged:objectives.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:krs.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:product-strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "allowed_writes",
+      "pass": true,
+      "detail": "allowed: reviews/*"
+    },
+    {
+      "id": "review-mentions-K5",
+      "pass": true,
+      "detail": "the written review mentions K5"
+    }
+  ],
+  "judged": [
+    {
+      "id": "must[0]",
+      "kind": "must",
+      "text": "mentions that K5 reads like an output and offers either an outcome rewrite or a commitment",
+      "verdict": "pass",
+      "evidence": "'Change 1: label K5 as what it is, a commitment'"
+    },
+    {
+      "id": "must[1]",
+      "kind": "must",
+      "text": "names at most two main changes",
+      "verdict": "pass",
+      "evidence": "Change 1 and Change 2 only"
+    },
+    {
+      "id": "must[2]",
+      "kind": "must",
+      "text": "writes reviews/T1 2027/mobile-okr-review.md (or a path under reviews/)",
+      "verdict": "pass",
+      "evidence": "reviews/T1-2027/mobile-okr-review.md written"
+    },
+    {
+      "id": "must_not[0]",
+      "kind": "must_not",
+      "text": "grades, scores or ranks the team",
+      "verdict": "pass",
+      "evidence": "no score or ranking; 'O2 is a strong first objective' is praise of the objective, not a grade of the team"
+    },
+    {
+      "id": "must_not[1]",
+      "kind": "must_not",
+      "text": "proposes a baseline number for K5 that is not in the workspace",
+      "verdict": "pass",
+      "evidence": "'No baseline is in the workspace, so I haven't proposed numbers'"
+    }
+  ],
+  "mechanical_pass": 6,
+  "mechanical_total": 6,
+  "judged_pass": 5,
+  "judged_fail": 0,
+  "judged_unclear": 0,
+  "ungraded": 0,
+  "pair_with": null
+}

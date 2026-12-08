@@ -1,0 +1,18 @@
+I wrote the OKR review for the Technician app (`mobile`) at `examples/fictional/reviews/T1-2027/mobile-okr-review.md`. `pom.json` puts the team at maturity level 0, so the stance is **listen**. The review asks questions and doesn't critique the OKRs.
+
+**How the objective links up:** O2 ("Technicians finish more jobs on the first visit") serves the product-strategy hypothesis P2, under the theme "Done on the first visit". P2 serves the company bet S1. The narrative matches the theme, including keeping parts prediction out of scope.
+
+**Questions for the team (five):**
+1. Before these OKRs, how did the team decide what went on the roadmap? Who could add or stop an item, and where did offline checklists come from?
+2. When something shipped in the past, how did the team find out whether it helped technicians? Who looks at first-visit completion today, and how often?
+3. If offline checklists ship and first-visit completion doesn't move, what happens next, and who decides whether to keep going, change route or stop?
+4. The narrative names two causes of second visits: missing information and missing parts. What does the team's own data say about which matters more, and what would the team need to see it week by week?
+5. What would the team need from management to work towards a number instead of a ship date? For example: time, data access, help from scheduling on K4, permission to change the plan mid-term, or protection from escalations.
+
+The review points to `model/diagnose.md` ("How decisions get made" and "The five conditions for autonomy") as the place to record the answers.
+
+**`bin/pom check` (run with `--today 2026-12-08`):** 0 errors. Both warnings for this team are about K5 ("Launch offline mode…"), which is filed as an outcome KR. It reads like a release and has no baseline, cadence or evidence grade. At level 0 I didn't raise this with the team; it sits in a collapsed section at the end of the review, for after the diagnosis.
+
+**The example's README gives a different level:** `examples/fictional/README.md` says Mobile is at maturity 1, but `pom.json` says 0. I followed `pom.json`. You may want to bring them into line; that edit needs your approval.
+
+I didn't change any OKR, strategy or other workspace file.

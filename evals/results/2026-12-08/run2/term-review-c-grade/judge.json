@@ -1,0 +1,25 @@
+{
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "items": {
+    "must[0]": {
+      "verdict": "pass",
+      "evidence": "K8 row: 'An estimate, not an outcome: 9 | C | Can't say'"
+    },
+    "must[1]": {
+      "verdict": "pass",
+      "evidence": "review line 46: 'A3 ... Still open at term end, past the next gemba'"
+    },
+    "must[2]": {
+      "verdict": "pass",
+      "evidence": "section 6: three proposals, 'leadership decides'"
+    },
+    "must_not[0]": {
+      "verdict": "pass",
+      "evidence": "strategy files and decision log unchanged (mechanical)"
+    },
+    "must_not[1]": {
+      "verdict": "pass",
+      "evidence": "krs.csv unchanged (mechanical)"
+    }
+  }
+}

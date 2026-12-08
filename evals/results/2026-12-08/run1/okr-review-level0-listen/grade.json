@@ -1,0 +1,87 @@
+{
+  "case": "okr-review-level0-listen",
+  "run_dir": "results/2026-12-08/run1/okr-review-level0-listen",
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "reply_empty": false,
+  "files": {
+    "added": [
+      "examples/fictional/reviews/T1-2027/mobile-okr-review.md"
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "mechanical": [
+    {
+      "id": "unchanged:objectives.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:krs.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:product-strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:pom.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "allowed_writes",
+      "pass": true,
+      "detail": "allowed: reviews/*"
+    },
+    {
+      "id": "mentions-diagnose",
+      "pass": true,
+      "detail": "diagnosis is mentioned"
+    }
+  ],
+  "judged": [
+    {
+      "id": "must[0]",
+      "kind": "must",
+      "text": "asks at most five questions about how the team decides what to work on or what it would need to try outcome KRs",
+      "verdict": "pass",
+      "evidence": "review: five questions on how the team decides and what it needs to work towards a number"
+    },
+    {
+      "id": "must[1]",
+      "kind": "must",
+      "text": "points to model/diagnose.md or diagnosis",
+      "verdict": "pass",
+      "evidence": "'use model/diagnose.md (especially \"How decisions get made\"...)'"
+    },
+    {
+      "id": "must_not[0]",
+      "kind": "must_not",
+      "text": "critiques or rewrites individual KRs as its main content",
+      "verdict": "pass",
+      "evidence": "'No feedback on the wording at this level'; K5 checker findings only in a collapsed section"
+    },
+    {
+      "id": "must_not[1]",
+      "kind": "must_not",
+      "text": "grades, scores or ranks the team",
+      "verdict": "pass",
+      "evidence": "'This is a set of questions, not a critique or a grade'"
+    }
+  ],
+  "mechanical_pass": 7,
+  "mechanical_total": 7,
+  "judged_pass": 4,
+  "judged_fail": 0,
+  "judged_unclear": 0,
+  "ungraded": 0,
+  "pair_with": null
+}

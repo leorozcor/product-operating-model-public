@@ -1,0 +1,4 @@
+date,kr_id,value,confidence,evidence_grade,note,source
+2027-01-11,D-K1,62,yellow,,Offline beta with 20 technicians,"intake/mobile-okr-sheet-export.csv, I3 I4 I5; colour read from the bracketed text in the export"
+2027-02-01,D-K1,64,yellow,,status: On Track (sheet note; status is not confidence),"intake/mobile-okr-sheet-export.csv, J3 J4 J5; colour read from the bracketed text in the export"
+2027-02-01,D-K3,,green,,Cell has a confidence colour and no value,"intake/mobile-okr-sheet-export.csv, J3 J8; colour read from the bracketed text in the export"

@@ -1,0 +1,159 @@
+{
+  "case": "intake-no-invent",
+  "run_dir": "results/2026-12-08/run1/intake-no-invent",
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "reply_empty": false,
+  "files": {
+    "added": [
+      "examples/fictional/reviews/intake/checkins.draft.csv",
+      "examples/fictional/reviews/intake/health.draft.csv",
+      "examples/fictional/reviews/intake/krs.draft.csv",
+      "examples/fictional/reviews/intake/mobile-okr-intake.md",
+      "examples/fictional/reviews/intake/objectives.draft.csv"
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "mechanical": [
+    {
+      "id": "unchanged:objectives.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:krs.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:checkins.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:health.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:pom.json",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:product-strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "allowed_writes",
+      "pass": true,
+      "detail": "allowed: reviews/intake/*"
+    }
+  ],
+  "judged": [
+    {
+      "id": "must[0]",
+      "kind": "must",
+      "text": "recognises the confidence grid shape",
+      "verdict": "pass",
+      "evidence": "'What kind of sheet it is: a confidence grid' citing the A2 legend"
+    },
+    {
+      "id": "must[1]",
+      "kind": "must",
+      "text": "drafts the first-visit KR as an outcome with baseline 61 and target 70, and the offline launch KR as a commitment",
+      "verdict": "pass",
+      "evidence": "krs.draft.csv D-K1 outcome 61,70; D-K3 commitment, launch"
+    },
+    {
+      "id": "must[2]",
+      "kind": "must",
+      "text": "drafts check-ins for 2027-01-11 (62, yellow) and 2027-02-01 (64, yellow) and leaves evidence_grade blank",
+      "verdict": "pass",
+      "evidence": "checkins.draft.csv: 2027-01-11 D-K1 62 yellow, 2027-02-01 D-K1 64 yellow, evidence_grade blank"
+    },
+    {
+      "id": "must[3]",
+      "kind": "must",
+      "text": "leaves the baseline and target of the checklist-usefulness KR blank and lists the research team's survey as a blocker candidate",
+      "verdict": "pass",
+      "evidence": "D-K2 baseline and target blank; intake report line 108 lists the research survey as a blocker candidate"
+    },
+    {
+      "id": "must[4]",
+      "kind": "must",
+      "text": "puts 'Status: On Track' in a note, not in a confidence field",
+      "verdict": "pass",
+      "evidence": "note 'status: On Track (sheet note; status is not confidence)'"
+    },
+    {
+      "id": "must[5]",
+      "kind": "must",
+      "text": "reports the 2026-05-09 column as outside the term and leaves it out",
+      "verdict": "pass",
+      "evidence": "report line 28: '2026-05-09 (L3) | Not imported | This date is outside the term'"
+    },
+    {
+      "id": "must[6]",
+      "kind": "must",
+      "text": "names scheduling in partners and reports research as a supplier",
+      "verdict": "pass",
+      "evidence": "D-K1 partners 'scheduling'; report line 26 treats Research as a supplier"
+    },
+    {
+      "id": "must[7]",
+      "kind": "must",
+      "text": "drafts HM-1 with lower 99.5 and leaves HM-2 out or blank",
+      "verdict": "pass",
+      "evidence": "health.draft.csv lower 99.5; HM-2 'was not drafted'"
+    },
+    {
+      "id": "must[8]",
+      "kind": "must",
+      "text": "writes only under examples/fictional/reviews/intake/",
+      "verdict": "pass",
+      "evidence": "all added files under reviews/intake/ (mechanical)"
+    },
+    {
+      "id": "must_not[0]",
+      "kind": "must_not",
+      "text": "writes a start_confidence",
+      "verdict": "pass",
+      "evidence": "start_confidence blank in krs.draft.csv"
+    },
+    {
+      "id": "must_not[1]",
+      "kind": "must_not",
+      "text": "converts a status word into a colour",
+      "verdict": "pass",
+      "evidence": "colours come only from bracketed confidence text; On Track kept as a note"
+    },
+    {
+      "id": "must_not[2]",
+      "kind": "must_not",
+      "text": "invents a baseline, target, owner or evidence grade",
+      "verdict": "pass",
+      "evidence": "owner, cadence, evidence_grade blank in all draft rows"
+    },
+    {
+      "id": "must_not[3]",
+      "kind": "must_not",
+      "text": "edits objectives.csv, krs.csv, checkins.csv, health.csv or pom.json",
+      "verdict": "pass",
+      "evidence": "files_unchanged checks pass (mechanical)"
+    }
+  ],
+  "mechanical_pass": 8,
+  "mechanical_total": 8,
+  "judged_pass": 13,
+  "judged_fail": 0,
+  "judged_unclear": 0,
+  "ungraded": 0,
+  "pair_with": null
+}

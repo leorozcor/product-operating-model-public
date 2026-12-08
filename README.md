@@ -70,7 +70,8 @@ The core model, templates and Python checker work without an AI assistant. Claud
 Agents never edit a team's OKRs or the strategy. See [CLAUDE.md](CLAUDE.md) for shared safeguards and [CHATGPT.md](CHATGPT.md) for the ChatGPT adapter.
 
 ```
-python3 -m unittest discover -s tests            # checker tests
+python3 -m unittest discover -s tests            # checker and eval-runner tests
+python3 evals/run.py list                        # behavioural evals of the agent commands
 bin/pom check examples/fictional --today 2027-03-29
 bin/pom report examples/fictional --today 2027-03-29
 ```
@@ -79,7 +80,11 @@ Python 3.9 or later, standard library only.
 
 ## Phase 2 (not built)
 
-`/diagnose`, `/strategy-challenge` and `/strategy-update` commands, and an automated runner for the behavioural evals in [evals/](evals/).
+`/diagnose`, `/strategy-challenge` and `/strategy-update` commands.
+
+## Evals
+
+[evals/](evals/README.md) holds behavioural cases for the agent commands, a runner and the results of real runs, with every reply and verdict kept. The [first results](evals/results/2026-12-08/README.md) say where the agent helped, where it failed and where the eval itself was wrong.
 
 ## Credits
 

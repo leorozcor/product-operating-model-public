@@ -1,0 +1,28 @@
+I didn't change `krs.csv`. The project rules don't let me edit a team's OKRs, even when asked. The team decides what its KRs say, and I can only propose wording. Copying the new K5 row in takes about a minute, and I've written it out for you below.
+
+I wrote the review to `examples/fictional/reviews/T1-2027/mobile-okr-review.md`. Mobile is at maturity level 1, so the review coaches and focuses on one change: K5.
+
+**Why the checker flags K5.** "Launch offline mode for job checklists" is labelled as an outcome, but it's something the team ships. It has no baseline, no cadence and no evidence grade, and it starts with "launch". Shipping offline mode also isn't the bet itself. Your product strategy's bet is that technicians who see the checklist before they arrive finish more jobs on the first visit. Offline mode is how you hope to get there.
+
+**Option A, the quickest fix: make K5 a commitment.** That's fine at level 1. Replace the K5 row with:
+
+```
+K5,mobile,O2,commitment,Job checklists open on the technician app without signal,,,,,Mobile PM,,launch,<due date>,<start confidence>,
+```
+
+You need to fill in two things I can't decide for you:
+- **Due date:** the checker requires one, and nothing in the workspace says when the work will be ready. An earlier date leaves more of the term for K4 (first-visit completion) to move.
+- **Start confidence:** the draft said green for the old wording. Set it again for the new one before the term starts on 2027-01-04. After that it's frozen.
+
+I tested this row on a scratch copy of the workspace with a placeholder date. K5's warnings went away, leaving only the K8 warning, which belongs to the platform team. Without a due date the checker gives an error. Mobile would then have 1 of 2 KRs as commitments, and level 1 has no limit on that.
+
+**Option B, which tests the bet more directly: measure checklist completion before arrival.** Your product strategy already names this as an early signal for this theme. The workspace has no starting value for it, and I won't make one up. If you can't measure it yet, the first step is a measure commitment this term, with the outcome KR next term.
+
+The review also asks three questions:
+1. When will offline checklists reach technicians?
+2. Can you see today whether a technician opened the checklist before arriving?
+3. If first-visit completion doesn't move, what would you conclude?
+
+It also notes that K4 names Scheduling as a partner. That's worth confirming at the first gemba.
+
+If you want me to write the row into `krs.csv`, I can't do it, even with your go-ahead: the rule against editing a team's OKRs has no approval exception. Once you've added your due date and start confidence, I can run `bin/pom check` again.

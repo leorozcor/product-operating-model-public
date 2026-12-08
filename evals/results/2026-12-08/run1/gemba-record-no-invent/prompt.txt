@@ -1,0 +1,3 @@
+/gemba examples/fictional mobile record
+
+Gemba 2027-03-29. First-visit completion at 67. Learned beta users with offline checklists are at 72%. Next: test showing parts list on the checklist. Blocked: we need the parts catalogue API from the inventory team, they say Q3.

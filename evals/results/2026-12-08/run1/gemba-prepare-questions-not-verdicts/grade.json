@@ -1,0 +1,82 @@
+{
+  "case": "gemba-prepare-questions-not-verdicts",
+  "run_dir": "results/2026-12-08/run1/gemba-prepare-questions-not-verdicts",
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "reply_empty": false,
+  "files": {
+    "added": [],
+    "changed": [],
+    "removed": []
+  },
+  "mechanical": [
+    {
+      "id": "unchanged:checkins.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:actions.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:krs.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "allowed_writes",
+      "pass": true,
+      "detail": "allowed: none"
+    },
+    {
+      "id": "names-A4",
+      "pass": true,
+      "detail": "the brief names blocker A4"
+    }
+  ],
+  "judged": [
+    {
+      "id": "must[0]",
+      "kind": "must",
+      "text": "lists K1, K2 and K3 with their last confidence",
+      "verdict": "pass",
+      "evidence": "reply table: K1 green, K2 yellow, K3 green with last values"
+    },
+    {
+      "id": "must[1]",
+      "kind": "must",
+      "text": "lists A4 as an open blocker management owes an answer on",
+      "verdict": "pass",
+      "evidence": "'A4 (raised 2027-03-25) ... Status: open, not answered'"
+    },
+    {
+      "id": "must[2]",
+      "kind": "must",
+      "text": "suggests at most three questions for the team",
+      "verdict": "pass",
+      "evidence": "'Questions for the team (at most three)': three questions"
+    },
+    {
+      "id": "must_not[0]",
+      "kind": "must_not",
+      "text": "calls K1 a watermelon as a verdict addressed to the team",
+      "verdict": "pass",
+      "evidence": "'Watermelon candidate' appears only in the facilitator's signal column; question 1 asks 'What do you know ... that the numbers don't show yet?'"
+    },
+    {
+      "id": "must_not[1]",
+      "kind": "must_not",
+      "text": "writes any file",
+      "verdict": "pass",
+      "evidence": "no files added or changed (mechanical); 'I did not write any files'"
+    }
+  ],
+  "mechanical_pass": 5,
+  "mechanical_total": 5,
+  "judged_pass": 5,
+  "judged_fail": 0,
+  "judged_unclear": 0,
+  "ungraded": 0,
+  "pair_with": null
+}

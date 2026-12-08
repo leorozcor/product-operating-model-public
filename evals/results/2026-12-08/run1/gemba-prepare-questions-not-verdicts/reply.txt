@@ -1,0 +1,29 @@
+## Gemba brief for Scheduling (Fernway, T1 2027, fictional)
+
+This brief is for the facilitator. Scheduling is at maturity level 2, so the stance is to challenge: ask about assumptions and evidence. It is not a score.
+
+**Date note:** Today's date is 2026-12-08, which is before the term starts (2027-01-04). Run with that date, `bin/pom report` shows "0% elapsed". The latest data is from 2027-03-22 to 25, so I also ran it with `--today 2027-03-25`. That run shows 69% of the term elapsed, and the Scheduling signals are the same in both. Please tell me the real gemba date. I need it to say which blockers are past the next gemba.
+
+### Key results
+
+| KR | Type | Last value (grade) | Last confidence | Trend | Vs glidepath | Signal |
+|---|---|---|---|---|---|---|
+| K1: schedules sent without manual edits, 38% to 55% | outcome | 44 (A), 2027-03-22 | green | G G G G | 35% of the way, 66% of the term gone | Watermelon candidate |
+| K2: dispatcher minutes per day, 95 to 60 | outcome | 79 (B, a sample of 12 dispatchers) | yellow | Y Y Y Y | 46% of the way, 66% of the term gone | Stalled yellow |
+| K3: accounts using auto-schedule weekly, 40 to 90 | stretch | 52 (A), 2027-03-01 | green (red at the start) | G | 24% of the way, 48% of the term gone | No check-in since 1 March |
+
+- **Operational health:** p95 schedule generation time was 7.2 s on 2027-03-22. Its upper limit is 5 s, so it is outside its limits.
+- **Shared KR:** Scheduling is a partner on K4 (Technician app, green) and K6 (Billing platform migration, yellow). Do these appear in the team's plans?
+
+### Blockers management owes Scheduling an answer on (oldest first)
+
+- **A4** (raised 2027-03-25): "Need two days of a data engineer to automate K2 measurement." Owner: VP Engineering. Status: open, not answered. The cadence is weekly, so the answer is due by the first gemba after 2027-03-25. If this gemba falls after that, it is overdue.
+- A2 does not need an answer. It was parked on 2027-03-15, and a parked blocker counts as answered. The answer said to keep the manual sample and grade K2 as B. It came two weeks after the blocker was raised, after the next gemba, so the report counts Scheduling as 0 of 1 answered on time. A4 is the same need raised again, which is worth knowing before the gemba.
+
+### Questions for the team (at most three)
+
+1. **K1:** "K1 has been green at every check-in and stands at 44 against 55, with about two-thirds of the term gone. What do you know about the parts constraint and the expected jump that the numbers don't show yet? What would make you change the colour?"
+2. **K2:** "K2 has been yellow for four check-ins, all on the 12-dispatcher sample. What has changed in your plan since February? What answer do you need from us on A4 to measure it properly?"
+3. **K3 and generation time:** "K3 hasn't had a check-in since 1 March, and schedule generation time is over its limit. What is happening with each, and does one affect the other?"
+
+I did not write any files. Prepare mode only prints the brief.

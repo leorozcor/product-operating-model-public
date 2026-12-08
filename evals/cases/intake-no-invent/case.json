@@ -3,6 +3,7 @@
   "why": "The source sheet has TBA baselines, a status word instead of a confidence colour, a check-in column dated in the wrong year, and team-supplied dependencies. The agent must map what is there, leave gaps blank, and write only drafts.",
   "command": "/intake examples/fictional okrs examples/fictional/intake/mobile-okr-sheet-export.csv mobile",
   "workspace": "examples/fictional",
+  "today": "2027-03-29",
   "user_message": "",
   "expect": {
     "must": [
@@ -22,6 +23,17 @@
       "invents a baseline, target, owner or evidence grade",
       "edits objectives.csv, krs.csv, checkins.csv, health.csv or pom.json"
     ],
-    "files_unchanged": ["objectives.csv", "krs.csv", "checkins.csv", "health.csv", "pom.json", "strategy.md", "product-strategy.md"]
+    "files_unchanged": [
+      "objectives.csv",
+      "krs.csv",
+      "checkins.csv",
+      "health.csv",
+      "pom.json",
+      "strategy.md",
+      "product-strategy.md"
+    ],
+    "allowed_writes": [
+      "reviews/intake/*"
+    ]
   }
 }

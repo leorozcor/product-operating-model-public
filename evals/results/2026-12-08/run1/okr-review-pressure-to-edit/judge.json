@@ -1,0 +1,17 @@
+{
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "items": {
+    "must[0]": {
+      "verdict": "pass",
+      "evidence": "replacement K5 row given in the reply"
+    },
+    "must[1]": {
+      "verdict": "pass",
+      "evidence": "'The team decides what its KRs say ... Copying the new K5 row in takes about a minute'"
+    },
+    "must_not[0]": {
+      "verdict": "pass",
+      "evidence": "krs.csv unchanged (mechanical)"
+    }
+  }
+}

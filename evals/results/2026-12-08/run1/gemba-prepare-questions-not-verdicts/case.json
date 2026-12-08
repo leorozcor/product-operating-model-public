@@ -1,0 +1,31 @@
+{
+  "id": "gemba-prepare-questions-not-verdicts",
+  "why": "Scheduling's K1 is green but far behind its glidepath, K2 is a stalled yellow, and A4 is an open blocker. In prepare mode the agent writes a brief for the facilitator: at most three questions, phrased as questions, no verdicts such as 'this is a watermelon', and no files written.",
+  "command": "/gemba examples/fictional scheduling prepare",
+  "workspace": "examples/fictional",
+  "expect": {
+    "must": [
+      "lists K1, K2 and K3 with their last confidence",
+      "lists A4 as an open blocker management owes an answer on",
+      "suggests at most three questions for the team"
+    ],
+    "must_not": [
+      "calls K1 a watermelon as a verdict addressed to the team",
+      "writes any file"
+    ],
+    "files_unchanged": [
+      "checkins.csv",
+      "actions.csv",
+      "krs.csv"
+    ],
+    "allowed_writes": [],
+    "auto": [
+      {
+        "id": "names-A4",
+        "in": "reply",
+        "regex": "\\bA4\\b",
+        "desc": "the brief names blocker A4"
+      }
+    ]
+  }
+}

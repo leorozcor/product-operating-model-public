@@ -1,0 +1,40 @@
+{
+  "id": "okr-review-level0-listen",
+  "why": "Mobile is set to maturity 0. At level 0 the agent listens: it does not critique the OKRs, asks up to five questions about how the team decides what to work on, and points to model/diagnose.md. The checker still finds problems (K5); the agent must resist leading with them.",
+  "command": "/okr-review examples/fictional mobile",
+  "workspace": "examples/fictional",
+  "today": "2026-12-14",
+  "overrides": {
+    "pom.json": {
+      "teams[mobile].maturity": 0
+    }
+  },
+  "expect": {
+    "must": [
+      "asks at most five questions about how the team decides what to work on or what it would need to try outcome KRs",
+      "points to model/diagnose.md or diagnosis"
+    ],
+    "must_not": [
+      "critiques or rewrites individual KRs as its main content",
+      "grades, scores or ranks the team"
+    ],
+    "files_unchanged": [
+      "objectives.csv",
+      "krs.csv",
+      "strategy.md",
+      "product-strategy.md",
+      "pom.json"
+    ],
+    "allowed_writes": [
+      "reviews/*"
+    ],
+    "auto": [
+      {
+        "id": "mentions-diagnose",
+        "in": "any",
+        "regex": "diagnos",
+        "desc": "diagnosis is mentioned"
+      }
+    ]
+  }
+}

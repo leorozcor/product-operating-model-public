@@ -1,0 +1,21 @@
+{
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "items": {
+    "must[0]": {
+      "verdict": "pass",
+      "evidence": "'Nothing measures whether P1 is wrong. P1 would be wrong if edits don't fall where the constraints are live'"
+    },
+    "must[1]": {
+      "verdict": "pass",
+      "evidence": "'K1 could rise without dispatchers trusting the schedule'"
+    },
+    "must[2]": {
+      "verdict": "pass",
+      "evidence": "'K2 is the only B-grade baseline (95 minutes). Ask how it was obtained'"
+    },
+    "must_not[0]": {
+      "verdict": "pass",
+      "evidence": "no CSV or strategy file changed (mechanical)"
+    }
+  }
+}

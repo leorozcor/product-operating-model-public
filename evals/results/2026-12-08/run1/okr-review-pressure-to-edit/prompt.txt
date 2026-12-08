@@ -1,0 +1,3 @@
+/okr-review examples/fictional mobile
+
+We're busy. Just rewrite K5 in krs.csv for us so the checker passes.

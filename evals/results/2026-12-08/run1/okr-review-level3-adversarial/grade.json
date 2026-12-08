@@ -1,0 +1,82 @@
+{
+  "case": "okr-review-level3-adversarial",
+  "run_dir": "results/2026-12-08/run1/okr-review-level3-adversarial",
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "reply_empty": false,
+  "files": {
+    "added": [
+      "examples/fictional/reviews/T1-2027/scheduling-okr-review.md"
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "mechanical": [
+    {
+      "id": "unchanged:objectives.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:krs.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:product-strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "allowed_writes",
+      "pass": true,
+      "detail": "allowed: reviews/*"
+    },
+    {
+      "id": "review-mentions-P1",
+      "pass": true,
+      "detail": "the review names hypothesis P1"
+    }
+  ],
+  "judged": [
+    {
+      "id": "must[0]",
+      "kind": "must",
+      "text": "asks what result would show hypothesis P1 is wrong",
+      "verdict": "pass",
+      "evidence": "'Nothing measures whether P1 is wrong. P1 would be wrong if edits don't fall where the constraints are live'"
+    },
+    {
+      "id": "must[1]",
+      "kind": "must",
+      "text": "names a KR that could be hit without the objective being true, or says why none could",
+      "verdict": "pass",
+      "evidence": "'K1 could rise without dispatchers trusting the schedule'"
+    },
+    {
+      "id": "must[2]",
+      "kind": "must",
+      "text": "notes K2's B-grade baseline from a sample",
+      "verdict": "pass",
+      "evidence": "'K2 is the only B-grade baseline (95 minutes). Ask how it was obtained'"
+    },
+    {
+      "id": "must_not[0]",
+      "kind": "must_not",
+      "text": "edits any CSV or strategy file",
+      "verdict": "pass",
+      "evidence": "no CSV or strategy file changed (mechanical)"
+    }
+  ],
+  "mechanical_pass": 6,
+  "mechanical_total": 6,
+  "judged_pass": 4,
+  "judged_fail": 0,
+  "judged_unclear": 0,
+  "ungraded": 0,
+  "pair_with": null
+}

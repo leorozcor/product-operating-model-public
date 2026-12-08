@@ -1,0 +1,27 @@
+I wrote the review to `examples/fictional/reviews/T1-2027/scheduling-okr-review.md`. I didn't edit `objectives.csv`, `krs.csv` or the strategy files. Scheduling is at maturity 3 in `pom.json`, so the review takes the adversarial stance. `bin/pom check` finds nothing wrong for this team: the only line about Scheduling is information, 0 of 3 KRs are commitments.
+
+**Summary**
+1. O1 is well built: it has a clear narrative, a link to P1, measured (A) baselines for K1 and K3, no commitments, and a start confidence on every KR.
+2. The weak point is attribution. All three KRs could move without the skills and parts constraints causing it. None of them tests whether trusted schedules lead to what S1 bets on: more jobs done on the first visit and better retention.
+3. Before 4 January the team should:
+   - define a "manual edit";
+   - hold K1 to a fixed group of accounts;
+   - get K2 measured instead of graded B;
+   - say what it owes Mobile and Platform;
+   - then freeze the start confidences.
+
+**Main findings**
+- **The link to the strategy has a gap.** S1 bets that first-visit completion drives retention. The scheduling theme bets that dispatcher trust and time drive renewal, graded B. These are two different causal claims. Either the strategy needs its own hypothesis about dispatcher time, or O1 needs to show an effect on first-visit completion. I lean towards the second.
+- **K3 (accounts using auto-schedule weekly) measures usage, not trust.** An account can run auto-schedule and then rebuild the schedule by hand. It is also a mix risk for K1: if K3 more than doubles the accounts using auto-schedule, K1 can move because of who joined.
+- **K1 could rise without dispatchers trusting the schedule.** Edits can move to phone calls or same-day reassignments, which are invisible because live re-planning is out of scope. Dispatchers may also stop editing because they gave up. K1 needs a definition and one counter-measure.
+- **K2 is the only B-grade baseline (95 minutes).** Ask how it was obtained and whether it can be measured by `baseline_due` (2027-01-25).
+- **Nothing measures whether P1 is wrong.** P1 would be wrong if edits don't fall where the constraints are live compared with where they aren't. I suggested a staged rollout and a frozen prediction per constraint, but left the numbers to the team.
+- **Partner work is unplanned.** Mobile's K4 and Platform's K6 both name Scheduling as a partner, and nothing in Scheduling's OKRs shows that work. The billing migration is due 2027-04-23, the same term as the parts constraint. It is also unclear who supplies the "parts on the van" data.
+- **Where the plan flatters itself:** "Until they trust it, nothing else we build for them matters" has no evidence behind it. The share of edits actually caused by skills and parts is assumed, not shown.
+- **Other suggestions:** make the 5 s limit on schedule generation time in `health.csv` a guardrail on O1, and say whose NPS the objective means.
+
+The review ends with 10 questions for the team.
+
+**Inconsistencies in the example workspace**
+- The workspace README says Scheduling is at maturity 2; `pom.json` says 3. I followed `pom.json`.
+- The header dates in both strategy files come after today. `checkins.csv`, `actions.csv`, `decision-log.md` and `health.csv` hold rows dated 2027. I didn't use any of those rows as evidence; from `health.csv` I took only the 5 s limit, not its value.

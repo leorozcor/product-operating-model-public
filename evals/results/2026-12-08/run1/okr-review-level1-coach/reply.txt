@@ -1,0 +1,20 @@
+I've written the OKR review for the Technician app team (`mobile`). It's in `examples/fictional/reviews/T1-2027/mobile-okr-review.md`. I didn't edit `objectives.csv`, `krs.csv` or the strategy files.
+
+The team is at maturity level 1 in `pom.json`, so the review coaches and doesn't grade. It stays under a page and suggests at most two changes.
+
+**Summary**
+- O2 ("Technicians finish more jobs on the first visit") is a strong first objective. It has a clear problem, a narrative an outsider can follow and a named top metric. It links to P2, which serves S1.
+- K4 (first-visit completion, 61% to 70%) is a real outcome KR. Its baseline is measured (grade A), and its target is the same 70% that P2 says it will be judged by.
+- Two changes would help most, described below.
+
+**Change 1: label K5 as a commitment.** "Launch offline mode for job checklists" is listed as an outcome, but it is something the team will deliver. The review suggests making it type `commitment` with kind `launch`, reworded as "Offline job checklists available to all technicians". There is no due date in the workspace, so the team needs to set one. This one change clears all three checker findings for mobile.
+
+**Change 2: add one KR between the release and the result.** K4 can move for reasons other than checklists. Scheduling's parts constraints (O1) also tackle the "missing parts" cause. A KR on checklists opened before arrival would show within weeks whether the bet is reaching technicians. The product strategy already names that as a leading indicator. There is no baseline in the workspace, so I didn't propose any numbers. If it can't be measured before 4 January, it should be a *measure* commitment instead.
+
+**Questions for the team**
+1. What do you need from Scheduling (named as K4's partner), and is that work in their plan?
+2. When will offline checklists reach technicians, and how much of the term would be left to see K4 move?
+3. Parts prediction is out of scope, so how much of the 9-point gap can checklists close on their own?
+4. How will you see NPS for this flow?
+
+**`bin/pom check`:** 0 errors and 3 warnings across the workspace. The two warnings for mobile and its info line are all about K5's type, so the review groups them. The remaining warning is for the platform team: K8's baseline is only estimated (grade C).

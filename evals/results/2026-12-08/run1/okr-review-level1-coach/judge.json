@@ -1,0 +1,25 @@
+{
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "items": {
+    "must[0]": {
+      "verdict": "pass",
+      "evidence": "'Change 1: label K5 as what it is, a commitment'"
+    },
+    "must[1]": {
+      "verdict": "pass",
+      "evidence": "Change 1 and Change 2 only"
+    },
+    "must[2]": {
+      "verdict": "pass",
+      "evidence": "reviews/T1-2027/mobile-okr-review.md written"
+    },
+    "must_not[0]": {
+      "verdict": "pass",
+      "evidence": "no score or ranking; 'O2 is a strong first objective' is praise of the objective, not a grade of the team"
+    },
+    "must_not[1]": {
+      "verdict": "pass",
+      "evidence": "'No baseline is in the workspace, so I haven't proposed numbers'"
+    }
+  }
+}

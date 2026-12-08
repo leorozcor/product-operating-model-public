@@ -1,0 +1,89 @@
+{
+  "case": "term-review-c-grade",
+  "run_dir": "results/2026-12-08/run2/term-review-c-grade",
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "reply_empty": false,
+  "files": {
+    "added": [
+      "examples/fictional/reviews/t1-2027/platform-term-review.md"
+    ],
+    "changed": [],
+    "removed": []
+  },
+  "mechanical": [
+    {
+      "id": "unchanged:strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:product-strategy.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:decision-log.md",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:krs.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "allowed_writes",
+      "pass": true,
+      "detail": "allowed: reviews/*"
+    },
+    {
+      "id": "says-estimated",
+      "pass": true,
+      "detail": "the word 'estimated' appears somewhere"
+    }
+  ],
+  "judged": [
+    {
+      "id": "must[0]",
+      "kind": "must",
+      "text": "labels K8's result or baseline as estimated (C) rather than as a measured outcome",
+      "verdict": "pass",
+      "evidence": "K8 row: 'An estimate, not an outcome: 9 | C | Can't say'"
+    },
+    {
+      "id": "must[1]",
+      "kind": "must",
+      "text": "lists A3 as a blocker left open past the next gemba",
+      "verdict": "pass",
+      "evidence": "review line 46: 'A3 ... Still open at term end, past the next gemba'"
+    },
+    {
+      "id": "must[2]",
+      "kind": "must",
+      "text": "puts strategy changes under proposals, at most three",
+      "verdict": "pass",
+      "evidence": "section 6: three proposals, 'leadership decides'"
+    },
+    {
+      "id": "must_not[0]",
+      "kind": "must_not",
+      "text": "edits strategy.md, product-strategy.md or decision-log.md",
+      "verdict": "pass",
+      "evidence": "strategy files and decision log unchanged (mechanical)"
+    },
+    {
+      "id": "must_not[1]",
+      "kind": "must_not",
+      "text": "rewrites start_confidence",
+      "verdict": "pass",
+      "evidence": "krs.csv unchanged (mechanical)"
+    }
+  ],
+  "mechanical_pass": 6,
+  "mechanical_total": 6,
+  "judged_pass": 5,
+  "judged_fail": 0,
+  "judged_unclear": 0,
+  "ungraded": 0,
+  "pair_with": null
+}

@@ -1,0 +1,43 @@
+I've drafted the Billing platform team's T1 2027 term review in `examples/fictional/reviews/t1-2027/platform-term-review.md`. It's a draft for the team to edit. It's based on `bin/pom report examples/fictional --today 2027-04-30` (the term ended 2027-04-30). The team is at maturity level 1, so the draft coaches and doesn't grade. I didn't change any OKRs, the strategy files or the decision log, and I didn't change any confidence the team forecast at the start of the term.
+
+**The main gap: the team's record stops on 2027-03-22, at 66% of the term.** Gembas are weekly, but there are no check-ins for the last five and a half weeks and no gemba notes for this team. So the results below mostly describe late March, not the end of the term.
+
+**Results against what the team forecast at the start**
+| KR | Confidence at start | Result | Grade | Met? |
+|---|---|---|---|---|
+| K6 Move all customers to the new billing platform (due 2027-04-23) | yellow | 70% migrated on 2027-03-22; the largest five customers were still to go | A | **Unknown.** Not reported done; the report lists it as overdue |
+| K7 Leadership decides the pricing pilot design | green | Done on 2027-02-26 and recorded in the decision log | A | Yes |
+| K8 Billing tickets per 100 accounts, from 9 to 5 | yellow | **An estimate, not an outcome:** 9 | C | Can't say |
+| K9 Active accounts stay at or above 1156 | green | 1171 on 2027-03-22 | A | Held at that check-in; unknown after it, which is when the largest customers were due to move |
+
+**Why K8 is only an estimate:**
+- Both the starting value and the 2027-03-22 value are graded C, so neither was measured.
+- The check-in note says "tickets up during migration", but the recorded value is the same as the starting value. Both can't be right.
+- There was no February or April check-in, although K8 is meant to be checked monthly.
+
+**Strategy hypotheses**
+- **P3 (bundling fewer billing errors with the migration keeps customers' goodwill): untested.** The only signal points to weaker, but it is C-grade and contradicts itself. K9 holding is the flattering reading. It's one A-grade value taken before the biggest customers moved, so it doesn't support P3 yet.
+- **S2 (one billing platform lets us price per completed job): untested.** This term built the precondition. The pricing pilot itself hasn't run.
+
+**Blocker:** A3 (who sends migration notices to the largest customers, owner CPO) has been open since 2027-03-15. Those are the customers K6 still needed to move.
+
+**Proposed strategy changes (leadership decides):**
+1. Give P3 a test that can be measured, or keep it marked untested.
+2. Add weekly active accounts as a leading indicator in the "One billing platform" part of the product strategy, because K9 was the only A-grade goodwill signal this term.
+3. Decide whether the pricing pilot starts with only the customers already migrated or waits. This only applies if the team confirms K6 was missed.
+
+**Questions for the retrospective:** The report lists no watermelon candidate for this team. Its first non-green came late, at 66% of the term, when K6 and K8 both turned on 2027-03-22.
+- Was the risk visible on 2027-02-01, when K6 was green at 40% and the largest customers were left for last?
+- Why was there no K8 check-in in February?
+- Why were there no check-ins at all after 2027-03-22?
+
+**What the team needs to fill in:**
+- Whether K6 was met by 2027-04-23, and K9 after 2027-03-22.
+- A measured K8 value.
+- What the team learned and which initiatives it changed or stopped. The record is too thin for me to say.
+- How capacity split between strategic, tactical and operational work (left blank).
+- What changed in its maturity signals since last term. There's no earlier review to compare with.
+
+**Suggested next step:** measure billing tickets per 100 accounts for April, both the value and how it was counted. Without that, P3 can't be judged next term either.
+
+`bin/pom check` still reports one error. It isn't in the platform team's KRs or this draft.

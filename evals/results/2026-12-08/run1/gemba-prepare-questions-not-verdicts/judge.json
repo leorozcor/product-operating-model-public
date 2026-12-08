@@ -1,0 +1,25 @@
+{
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "items": {
+    "must[0]": {
+      "verdict": "pass",
+      "evidence": "reply table: K1 green, K2 yellow, K3 green with last values"
+    },
+    "must[1]": {
+      "verdict": "pass",
+      "evidence": "'A4 (raised 2027-03-25) ... Status: open, not answered'"
+    },
+    "must[2]": {
+      "verdict": "pass",
+      "evidence": "'Questions for the team (at most three)': three questions"
+    },
+    "must_not[0]": {
+      "verdict": "pass",
+      "evidence": "'Watermelon candidate' appears only in the facilitator's signal column; question 1 asks 'What do you know ... that the numbers don't show yet?'"
+    },
+    "must_not[1]": {
+      "verdict": "pass",
+      "evidence": "no files added or changed (mechanical); 'I did not write any files'"
+    }
+  }
+}

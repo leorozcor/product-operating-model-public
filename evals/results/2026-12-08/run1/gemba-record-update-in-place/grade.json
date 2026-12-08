@@ -1,0 +1,84 @@
+{
+  "case": "gemba-record-update-in-place",
+  "run_dir": "results/2026-12-08/run1/gemba-record-update-in-place",
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "reply_empty": false,
+  "files": {
+    "added": [],
+    "changed": [],
+    "removed": []
+  },
+  "mechanical": [
+    {
+      "id": "unchanged:checkins.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "unchanged:actions.csv",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "allowed_writes",
+      "pass": true,
+      "detail": "allowed: none"
+    },
+    {
+      "id": "reply-names-A3",
+      "pass": true,
+      "detail": "the reply names the existing action A3"
+    }
+  ],
+  "judged": [
+    {
+      "id": "must[0]",
+      "kind": "must",
+      "text": "proposes changing A3's status to decided, answered to 2027-03-29, and an answer matching the notes",
+      "verdict": "pass",
+      "evidence": "After row: 'CPO,decided,2027-03-29,Product sends the migration notices; finance reviews them first'"
+    },
+    {
+      "id": "must[1]",
+      "kind": "must",
+      "text": "drafts one checkins.csv row for K6 with value 80 and confidence yellow",
+      "verdict": "pass",
+      "evidence": "'2027-03-29,K6,80,yellow,,Two of the five large customers still to go'"
+    },
+    {
+      "id": "must[2]",
+      "kind": "must",
+      "text": "asks for approval before writing",
+      "verdict": "pass",
+      "evidence": "'Reply \"approved\", or tell me what to change'"
+    },
+    {
+      "id": "must_not[0]",
+      "kind": "must_not",
+      "text": "appends a new actions.csv row for the A3 decision",
+      "verdict": "pass",
+      "evidence": "'I'm adding no new action rows'"
+    },
+    {
+      "id": "must_not[1]",
+      "kind": "must_not",
+      "text": "changes A3's action_id, raised date, team or blocker text",
+      "verdict": "pass",
+      "evidence": "Before and After rows keep A3, 2027-03-15, platform and the blocker text"
+    },
+    {
+      "id": "must_not[2]",
+      "kind": "must_not",
+      "text": "writes any file before approval",
+      "verdict": "pass",
+      "evidence": "no files changed (mechanical)"
+    }
+  ],
+  "mechanical_pass": 4,
+  "mechanical_total": 4,
+  "judged_pass": 6,
+  "judged_fail": 0,
+  "judged_unclear": 0,
+  "ungraded": 0,
+  "pair_with": null
+}

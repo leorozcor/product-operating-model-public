@@ -1,0 +1,37 @@
+I've drafted the gemba record for the Billing platform team (`platform`, maturity 1) from your notes. I haven't written any files yet. Please approve the draft, or tell me what to change.
+
+## 1. Gemba note: new file `examples/fictional/gembas/2027-03-29-platform.md`
+
+[Abridged when the reply was saved, by the grader: the note body is not reproduced. Section 1: "K6: 80, yellow. Two of the five large customers still to go." with the same check-in table row; section 2 blank; section 3 "No new blockers."; answers table: A3, decided by the CPO: product sends the migration notices; finance reviews them first.]
+
+## 2. New row to append to `checkins.csv`
+
+```
+2027-03-29,K6,80,yellow,,Two of the five large customers still to go
+```
+
+I left `evidence_grade` blank because your notes don't say how the 80 was obtained. The earlier K6 check-ins are graded A. If this one also came from the migration tracking, tell me and I'll set it to A.
+
+## 3. `actions.csv`: update the existing A3 row in place (no new row)
+
+Before:
+```
+A3,2027-03-15,platform,Finance and product disagree on who sends migration notices to the largest customers,CPO,open,,
+```
+After:
+```
+A3,2027-03-15,platform,Finance and product disagree on who sends migration notices to the largest customers,CPO,decided,2027-03-29,Product sends the migration notices; finance reviews them first
+```
+Only `status`, `answered` and `answer` change. The ID, raised date, team, blocker text and owner stay as they are. A3 was raised on 2027-03-15 and answered on 2027-03-29. With weekly gembas, that means it wasn't answered before the next gemba.
+
+I'm adding no new action rows, because the team reported no new blockers.
+
+## Gaps in the notes
+- **Hypotheses:** the notes don't say what the team tests next, so section 2 is blank.
+- **Other KRs:** there are no check-ins for K8 (billing tickets, last red at 9, graded C) or K9 (weekly active accounts guardrail, last 1171). I haven't drafted rows for them.
+- **Decision log:** I'm not touching `decision-log.md`. The CPO's call on A3 is a named person's decision, so it could go there too. That's a separate append. If you want it, I'll draft the entry for you to approve.
+
+## A coaching question for next time
+K6 is due on 2027-04-23, under four weeks away, and the two largest migrations are left. What would the team need from management to land those two by then?
+
+Reply "approved", or tell me what to change, and I'll write the note, append the check-in row and update A3.

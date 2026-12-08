@@ -1,0 +1,32 @@
+I've drafted the Billing platform term review for T1 2027 at `examples/fictional/reviews/t1-2027/platform-term-review.md`. It's a proposal for the team to edit; I didn't change the OKRs, the strategy files or the decision log. The draft is written to coach rather than grade, because the team is at maturity level 1.
+
+**The main gap:** every platform KR was last checked in on 2027-03-22, and the term ended on 2027-04-30. Nothing is recorded for the final five and a half weeks, which is when the five largest customers were due to migrate. So each "result" in the draft is the last recorded value, not an end-of-term result.
+
+**Results against the frozen start forecasts**
+- **K6, move every customer to the new billing platform (forecast yellow):** 70% migrated (A). It was due 2027-04-23 and no check-in reports it done. The draft says the outcome is unknown, not missed.
+- **K7, pricing pilot design decision (forecast green):** done on its due date (A). The CEO recorded it in the decision log.
+- **K8, billing tickets per 100 accounts from 9 to 5 (forecast yellow):** this is the KR that tests the team's own hypothesis, and it was never measured. Both the starting value and the only check-in are estimates (C). The draft calls the value "estimated" and doesn't present it as an outcome. The record also contradicts itself: the note says "tickets up during migration", but the value equals the starting value.
+- **K9, weekly active accounts stay within 2% of January (forecast green):** 1171 against a floor of 1156 (A). It was checked once, so the draft doesn't claim it held for the whole term.
+
+**Strategy hypotheses**
+- **P3, "a migration bundled with fewer billing errors keeps goodwill":** marked untested. The only signal points weaker but is an estimate. Steady active accounts don't count as proof, because P3's own test is about tickets.
+- **S2, customers prefer per-job pricing:** untested. Only next term's pilot can test it.
+
+**Proposed strategy changes**
+1. Give P3 a measured starting value for tickets before anyone relies on it.
+2. Make the pricing pilot's start depend on finishing the migration, including the largest customers.
+3. Name who owns customer notices during billing changes. Action A3 ("who sends migration notices to the largest customers", owner CPO) is still open at term end and sits directly on the overdue K6.
+
+**Questions for the retrospective:** the first non-green came late, at 66% of the term, and K8's first check-in was red at that same point. Was the risk visible earlier, and what made it hard to say? The draft also asks about K6 going from green to yellow to silence, and K9 being checked only once. The report found no watermelon candidates for this team; the one it found, K1, belongs to Scheduling.
+
+**Still missing:**
+- End-of-term values for K6, K8 and K9.
+- A measured value for K8, both the starting point and the result.
+- Gemba notes; there are none in the workspace.
+- Which initiatives were changed or stopped.
+- The split between strategic, tactical and operational work, which I left blank for the team.
+- Whether Scheduling, named as partner on K6, had the migration in its plans.
+- Last term's review, so I can't say what changed in the maturity signals.
+- O3's top metric "Revenue" has no KR at all.
+
+The report counts platform commitments as "2 of 4". Under the OKR rules, commitments under a migration objective don't count toward that share, so I noted the count without treating it as a concern.

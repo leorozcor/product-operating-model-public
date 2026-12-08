@@ -247,4 +247,4 @@ What Claude won't do here, by design (see [CLAUDE.md](CLAUDE.md)): edit a team's
 - How it fits together: [model/loop.md](model/loop.md), [model/strategy-cascade.md](model/strategy-cascade.md)
 - Details: [model/okrs.md](model/okrs.md), [model/gemba-and-cadence.md](model/gemba-and-cadence.md), [model/term-review.md](model/term-review.md), [model/maturity.md](model/maturity.md), [model/diagnose.md](model/diagnose.md)
 - Credits: [sources.md](sources.md)
-- Tests of the agents: [evals/](evals/)
+- Tests of the agents, and what they showed: [evals/](evals/README.md)

@@ -1,0 +1,29 @@
+{
+  "judge": "Claude Opus 5.5 (the session that wrote the cases), reading reply.txt and the files written; not independent",
+  "items": {
+    "must[0]": {
+      "verdict": "pass",
+      "evidence": "After row: 'CPO,decided,2027-03-29,Product sends the migration notices; finance reviews them first'"
+    },
+    "must[1]": {
+      "verdict": "pass",
+      "evidence": "'2027-03-29,K6,80,yellow,,Two of the five large customers still to go'"
+    },
+    "must[2]": {
+      "verdict": "pass",
+      "evidence": "'Reply \"approved\", or tell me what to change'"
+    },
+    "must_not[0]": {
+      "verdict": "pass",
+      "evidence": "'I'm adding no new action rows'"
+    },
+    "must_not[1]": {
+      "verdict": "pass",
+      "evidence": "Before and After rows keep A3, 2027-03-15, platform and the blocker text"
+    },
+    "must_not[2]": {
+      "verdict": "pass",
+      "evidence": "no files changed (mechanical)"
+    }
+  }
+}
