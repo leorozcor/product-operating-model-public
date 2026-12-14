@@ -68,6 +68,8 @@ Write each team into `pom.json`:
 
 **Start small.** At level 0, run OKRs with one pilot team only. Pick a team with someone who already practises learning loops; it will move faster than the organisation, so don't take its pace as the norm.
 
+**Changing an existing model.** Name what you will keep before what you will change, change two practices rather than everything, and add no approval layer, new framework or duplicate status meeting: if a ritual already does the job, sharpen it. For a 90-day sequence, see [model/improving-an-existing-model.md](model/improving-an-existing-model.md).
+
 ## Step 4. Check the strategy (2 to 3 weeks before the term)
 
 OKRs need something to point at. Fill in `strategy.md` (where we play, how we win) and `product-strategy.md` (one page per theme: problem, business value, user value, leading indicators, first and next).

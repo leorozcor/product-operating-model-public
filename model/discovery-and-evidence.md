@@ -14,6 +14,24 @@ An initiative is a **hypothesis about how to move an outcome**. Delivery can be 
 
 Prioritise missing information by its ability to change the next decision and the consequences of being wrong. Do not gather information merely because it is available.
 
+## Stay in the problem space
+
+**Understand the problem before committing to a solution** (heuristic). For consequential opportunities, a short problem brief can make the customer problem, strategic relevance, evidence and unresolved risks explicit. Actively seek evidence that would disconfirm the opportunity.
+
+Distinguish solution exploration from solution commitment. Cheap prototypes, technical experiments and alternative solution concepts may help establish whether a problem is worth solving. Defer expensive analysis and irreversible commitments until the evidence warrants them. A problem brief is a thinking tool, not a mandatory approval gate.
+
+**Strategic questions as investment choices.** Leadership may prioritise a consequential uncertainty without prescribing its answer. The team investigates the drivers of a customer or business outcome and determines which are within its influence.
+
+A legitimate discovery result may be a product intervention, an operational or commercial intervention, further investigation, or a recommendation not to invest in the problem. Discovery should not be required to justify the development of software.
+
+**Use cheaper building to improve discovery, not merely increase delivery.** Where AI reduces the cost of creating testable artifacts, consider exploring multiple competing approaches before committing substantial resources. Use prototypes to test assumptions, expose constraints and enable conversations with real customers.
+
+Distinguish generated hypotheses, synthetic evidence, observed customer behaviour and production outcomes. AI-generated personas, simulated users and summaries are useful exploratory inputs but do not substitute for evidence from the relevant customers.
+
+Evaluate success through the quality and speed of learning and the decisions enabled, including decisions not to ship.
+
+**Design autonomy around the customer's task and risk.** Choose between conventional controls, conversational interactions and delegated agentic execution according to the user's needs. Make uncertainty, permissions, progress, intervention and recovery understandable. Reduce the total effort required to complete the customer's job, including verification and correction, rather than merely reducing clicks or human input.
+
 ## Compare like with like
 
 - **Compare cohorts at the same age.** Customers or partners who joined at different times sit at different points of the same curve: a 3-month rate and an 18-month target are two points on one curve, not a gap. Compare cohorts at the same age.

@@ -18,6 +18,8 @@ A concept-stage toolkit for running product strategy, OKRs, gembas and term revi
 2. **[model/loop.md](model/loop.md)**: the loop, who owns each step, and the rules that hold across it.
 3. The other model pages:
    - [diagnose.md](model/diagnose.md): what to learn before introducing anything
+   - [improving-an-existing-model.md](model/improving-an-existing-model.md): optional 90-day coaching pattern for preserving strengths, introducing bounded changes and evaluating their effects
+   - [finance-and-funding.md](model/finance-and-funding.md): annual investment envelopes, adaptive term priorities, discovery funding, financial accountability and portfolio governance
    - [strategy-cascade.md](model/strategy-cascade.md): strategy down to initiatives and learning back up; strategic, tactical and operational work
    - [okrs.md](model/okrs.md): narratives; outcome, commitment and stretch KRs; initiatives
    - [gemba-and-cadence.md](model/gemba-and-cadence.md): terms and the 15-minute gemba
@@ -26,6 +28,8 @@ A concept-stage toolkit for running product strategy, OKRs, gembas and term revi
    - [teams-and-dependencies.md](model/teams-and-dependencies.md): team decision boundaries, cross-functional partners and dependency agreements
    - [discovery-and-evidence.md](model/discovery-and-evidence.md): turning product risks and initiatives into credible learning
    - [intake.md](model/intake.md): reading the strategy decks and OKR spreadsheets a company already has, and mapping them onto the model
+   - [ai-enabled-operating-model.md](model/ai-enabled-operating-model.md): how AI changes strategy, discovery, delivery, product evaluation and organisational work
+   - [ai-across-the-loop.md](model/ai-across-the-loop.md): practical implications of AI for discovery, delivery, quality and the learning cadence
    - [agentic-work.md](model/agentic-work.md): optional human-approved agent execution, independent reviews, evidence and safety gates.
    - [pm-development.md](model/pm-development.md): product manager competencies, the individual-contributor and manager tracks (outside the loop; input for career ladders)
 4. **[examples/fictional/](examples/fictional/)**: a made-up company mid-term, to see everything working.

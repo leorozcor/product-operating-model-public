@@ -43,11 +43,17 @@ This toolkit is built on a set of beliefs about how product organisations learn.
 Decisions are where strategy, values and culture become concrete. A level can't be skipped: empowerment without a common vision is a free-for-all, and a vision without safety never hears bad news.
 
 **2.2 Trust distributes judgment; fear seeks control** (hypothesis). "The opposite of empowerment is not micromanagement. It is an organisation that is too afraid to let reality travel upward and judgment travel downward." Fear is not always pathological; the question is what the organisation converts it into.
+
+Empowerment has an epistemic rationale, not merely a cultural one. Decision authority should sit as close as practicable to the people with relevant knowledge of the customer, the problem, the technology and the consequences of the decision. Leadership supplies wider context and resolves trade-offs that exceed the team's boundaries.
 *What would count against it:* teams that report bad news early and get more autonomy as a result, in a place where leaders are visibly afraid.
 *In this model:* OKR maturity is never allowed to outrun trust. The agents watch for signs of fear, such as KRs that stay green until the last week, and raise them as a system problem, not a team failure.
 
 **2.3 Autonomy needs five things at once** (hypothesis). Autonomy, clarity of direction, sponsorship, available expertise and trust are conjunctive, not additive. Each missing piece fails in its own way: autonomy without clarity drifts, clarity without sponsorship stalls, and so on.
 *In this model:* the diagnosis checks all five before a team is moved up a maturity level.
+
+**Empowerment does not absolve leadership of making choices.** Delegating decisions without providing usable strategic context transfers ambiguity rather than authority. Leadership must make the strategic choices and investment trade-offs that teams cannot reasonably make independently, while leaving teams free to determine how best to achieve their outcomes.
+
+The test of strategic clarity is not whether teams have received or understood a strategy presentation, but whether the strategy helps them make materially better choices without repeatedly escalating them.
 
 **2.4 Reality before reassurance** (principle). A healthy organisation would rather learn an uncomfortable truth than keep a comforting story.
 *In this model:* "red" is information, not failure. Hiding a red is the failure.
@@ -109,6 +115,22 @@ Escalation is an exercise of ownership, not its abdication.
 
 **3.11 Strategic impact is explicit** (heuristic). Each objective names the top-level metric it should move (for example customer satisfaction, employee engagement, revenue or contribution). If it moves none, ask why it is an objective.
 
+**3.12 Do not ship the organisation chart** (principle). Customers should experience a coherent solution to their problem, not the internal boundaries, incentives and unresolved disagreements of the organisation providing it.
+
+Conway's law suggests that designed systems tend to reflect the communication structures of the organisations that produce them. Treat product architecture, team boundaries, decision rights and communication patterns as interconnected design choices.
+
+**Organise around customers, not internal functions.** Customer types, customer journeys and value streams should be primary considerations when designing product organisations. Persistent, cross-functional teams should own meaningful customer problems and outcomes end to end.
+
+Where customer types have materially different needs, behaviours or economics, reflect those differences in team missions and accountability. Where capabilities are genuinely shared, provide them through enabling teams or platforms.
+
+Organisational structure and product architecture should serve the customer experience, not dictate it. Customers should not have to navigate internal organisational boundaries to accomplish their goals.
+
+*Diagnostic hypothesis:* fragmented journeys, inconsistent policies, excessive configuration and contradictory AI behaviour may reveal unresolved organisational trade-offs. Investigate the causal mechanism rather than assuming every product defect originates in organisational structure.
+
+*What would count against it:* organisations with fragmented internal structures that consistently produce coherent experiences through effective coordination, or product fragmentation that persists despite aligned teams and communication.
+
+*In this model:* team charters follow customer problems (`model/teams-and-dependencies.md`), and the customer-facing diagnostic treats configuration sprawl as a possible symptom of unresolved internal trade-offs. See `model/diagnose.md` and `model/ai-across-the-loop.md` for the diagnostic and AI application.
+
 ## 4. Strategy and learning
 
 **4.1 Strategy and OKRs refine each other** (principle). Strategy sets direction for OKRs, and what OKRs teach should revise strategy. A strategy that never changes after a term of evidence is either very good or not listening. Usually it is not listening. Stability can be the right choice, but then leadership should be able to show the evidence it considered.
@@ -136,8 +158,18 @@ Escalation is an exercise of ownership, not its abdication.
 *In this model:* the term review asks how much capacity went to planned outcomes, to urgent work and to learning.
 
 **4.11 How money flows decides what teams may learn** (principle). An annual project budget with a fixed scope, date and cost, reviewed on whether it finished on time, pays for outputs and checks completion, whatever the process is called. A team that learns in February that the customer doesn't want the thing has to re-pitch or keep building. Fund a team or an outcome area for the year instead. Leadership sets the outcomes and guardrails. Teams choose the route and change it when the evidence changes, without re-approval. Budget reviews ask what moved, not what shipped. And there is a real mechanism to stop work that isn't delivering. The fault lies in the system, not in finance. AI makes this urgent: when building is cheap, a once-a-year gate approves more projects, faster, and nothing asks whether they are still worth it (see 6.2).
+
+Financial accountability does not require freezing product solutions. Annual investment envelopes can coexist with adaptive term priorities. Distinguish the lifecycle of the product, the investment decision and the accounting asset. Reliable actuals, accessible data and distributed cost ownership are foundations for adaptive funding. See `model/finance-and-funding.md`.
 *What would count against it:* project-funded teams that regularly change course mid-year on evidence; or persistently funded teams that are never re-pointed or stopped, which shows the stop mechanism matters more than the funding unit.
 *In this model:* diagnosis asks what happens when a team learns it was wrong; the term review asks what moved and whether anything should stop.
+
+**4.12 Resource allocation shapes organisational politics** (hypothesis). When business units must repeatedly compete for a shared pool of scarce people and money, they are incentivised to optimise their investment cases as well as their customer outcomes. Stable capacity and explicit portfolio trade-offs may reduce this competition. They do not eliminate scarcity, politics or the need to reallocate investment.
+
+*What would count against it:* shared-resource organisations that allocate capacity transparently and adapt quickly, or dedicated-team organisations in which political competition persists despite stable funding.
+
+**4.13 Discovery can be a strategic investment objective** (principle). Reducing consequential uncertainty is a legitimate use of product investment. Leadership may prioritise learning about customers, markets, business models or willingness to pay before revenue can responsibly be forecast. Judge discovery by the quality of evidence and the decisions it enables, not by immediate revenue or research activity alone.
+
+*In this model (4.13):* see `model/discovery-and-evidence.md` for strategic questions as investment choices.
 
 ## 5. Bets, launches and forecasting
 
@@ -153,12 +185,18 @@ Escalation is an exercise of ownership, not its abdication.
 
 **5.6 Keep supply metrics apart from business results** (heuristic). Counting suppliers, partners or listings is not the same as measuring the business they should produce.
 
+**5.7 Forecast at the resolution justified by the evidence** (heuristic). Precision is not accuracy. Model the drivers that materially affect the decision, make assumptions visible, use coherent scenarios and increase detail where evidence justifies it. Preserve accurate actuals while allowing forecasts to change as reality changes. Keep the original forecast for comparison (4.3).
+
 ## 6. AI in the operating model
+
+**The agentic product operating model in one paragraph.** AI makes building cheap, so the operating model's job shifts from managing delivery capacity to managing judgement: clear bets, fast evidence, explicit quality bars, and people who decide. Agents do bounded work under a brief and challenge the evidence; humans own the outcomes, the trade-offs and the decision to stop. The model doesn't need an AI layer on top. It needs every existing practice to say what changes when building is cheap (see `model/ai-across-the-loop.md`).
 
 **6.1 AI is an amplifier** (hypothesis). It amplifies how good or bad an organisation already is. Without documentation, taste, vision and objectives it produces slop at scale.
 *What would count against it:* weak teams that get reliably better by adopting AI tools alone.
 
 **6.2 AI expands "could" faster than it resolves "should"** (hypothesis). When building gets cheaper, choosing badly gets more expensive. The old constraints were a brake on bad decisions. The hard problem becomes knowing what to build, not building it. It is also a limit on the customer's side: more changes than users can absorb raise their cognitive load, and they leave.
+
+*Extension (hypothesis):* AI may reduce dependence on individuals who hold technical knowledge in their heads, making legacy systems easier to understand. This does not make engineers interchangeable. Business context, domain expertise, architectural understanding and the ability to evaluate generated work remain essential. Whether AI improves organisational flexibility without eroding ownership is an open empirical question.
 *In this model:* the agents challenge choices and evidence; they don't generate roadmaps.
 
 **Customer absorption capacity** (hypothesis). As the cost of building decreases, the capacity of customers to understand, adopt and benefit from change may become a limiting condition. Individually valuable features can collectively impose excessive cognitive and adaptation costs. Optimise for customer value and time, not the rate of release.
@@ -167,6 +205,12 @@ Escalation is an exercise of ownership, not its abdication.
 *In this model:* agents never write a team's OKRs or a strategy for them. They ask questions, run checks and draft notes that people then own.
 
 **6.4 Agents challenge; people decide** (principle). Every decision in this toolkit belongs to a named person. An agent can raise, propose and record; it can't approve.
+
+**AI should expand the space of explored options, not automatically the volume of shipped solutions (principle).** As implementation becomes cheaper, product teams should exploit the opportunity to investigate competing approaches, test assumptions and discard weak solutions. The productivity dividend should be allocated deliberately rather than automatically converted into additional commitments.
+*In this model:* see discovery and finance guidance.
+
+**Evaluation is an essential product capability in probabilistic systems (principle).** When product behaviour depends on AI, understanding what constitutes a good result, which failures are acceptable, how quality can be measured and when human intervention is necessary becomes part of product judgment. Evaluation is not merely an engineering activity or a final quality gate.
+*In this model:* see `model/agentic-work.md` and `templates/ai-product-evaluation.md`.
 
 ---
 

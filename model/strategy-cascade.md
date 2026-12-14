@@ -28,6 +28,20 @@ At the start of each term, before teams write OKRs, the management team gives th
 
 Teams still write their own OKRs against the bets and choose their own solutions. The test of the guidance is whether it changed any choice.
 
+**Weighing a bet** (heuristic). For a consequential bet, talk through six questions rather than computing a score: how likely is it to work, how big is the benefit if it does, how long until we know, what does it cost in money, time and people, can we reverse it, and what does it enable or prevent later. Speed up for reversible bets; slow down for one-way doors.
+
+**A test before the term starts:** "If every team hits its targets, how will the company be better positioned next year?" If nobody can answer in a sentence, the guidance or the OKRs have lost the strategy.
+
+**AI bets go in the guidance like any other bet:** named, with a share of attention, a learning commitment that includes quality measures (not only usage), and a continue, change or stop decision at the term review. Leaving AI out of the guidance doesn't keep it out of the work; it only makes it invisible.
+
+**Decision usefulness test.** Before finalising term guidance, identify at least one consequential choice it should help a team make differently: which problem to investigate, which investment to prioritise, or which otherwise attractive opportunity to defer.
+
+At the term review, ask teams which decisions the guidance actually influenced. If virtually any existing initiative can be justified against the guidance, investigate whether leadership has communicated ambitions without making strategic choices.
+
+Material new evidence or commercial urgency can justify revisiting priorities during the term. Make the displaced work and the reason for the change explicit. The planning cadence must not become a barrier to responding to reality.
+
+**Distinguish three strategic uses of AI:** creating customer value through AI-enabled products, improving the product development system through AI-assisted work, and improving organisational decision-making and coordination. Evaluate each against its own outcomes, risks and economics. Do not treat tool adoption as evidence of customer value or organisational transformation.
+
 ## Up: from the work back to strategy
 
 1. **Gembas** surface learning and blockers every week to month. Management answers blockers before the next gemba.
@@ -76,6 +90,12 @@ Uncertainty should be explicit, owned and investigated.
 
 Do not confuse an ambitious goal, a roadmap, a prioritisation
 score or a list of initiatives with a strategy.
+
+**Separate direction, destination and route.** Anchor strategy in customer problems and a defensible way to create value. Make the intended future experience tangible through a narrative, wireframe or North Star prototype at the fidelity appropriate to the decision. Sequence near-term investments according to what each step learns, delivers or enables. Revise the roadmap as evidence changes without automatically abandoning the strategic direction.
+
+**Test whether outcomes compound into strategic advantage.** Ask what each investment enables next, whether the resulting capabilities reinforce one another and whether local improvements impose costs elsewhere in the system. Hitting every team's targets does not establish that the company is moving toward its intended strategic position.
+
+For consequential strategic choices, examine probability, impact, feedback latency, cost, reversibility and second-order effects. Use these as prompts for judgment, not a weighted scoring formula. Record assumptions, alternatives, relevant evidence and conditions for changing course.
 
 ## Product strategy on one page
 

@@ -6,7 +6,7 @@ This page sits outside the loop. The loop improves how teams decide and learn; t
 
 ## Competency areas
 
-Twelve areas a product team needs covered. No single product manager is strong in all of them ("unicorns don't exist"). The team, with its designers, engineers, analysts and marketers, should cover them between its members. A product manager knows enough of each to work well with the specialist.
+Twelve areas a product team needs covered, plus a thirteenth added in 2026. No single product manager is strong in all of them ("unicorns don't exist"). The team, with its designers, engineers, analysts and marketers, should cover them between its members. A product manager knows enough of each to work well with the specialist.
 
 | Area | What it covers |
 |---|---|
@@ -22,6 +22,7 @@ Twelve areas a product team needs covered. No single product manager is strong i
 | Leadership | Building trust, influencing decisions, inspiring in your own way, connecting the company's purpose and strategy to the team's, unblocking and celebrating the team, managing expectations, diversity and inclusion |
 | Strategy | Tying product decisions to vision and strategy, themes rather than features, planning for good, base and bad scenarios, several time horizons (week, sprint, term, year) |
 | Technology | Technical architecture, technical debt, following new technology to see what it makes possible |
+| AI judgement *(added 2026, not from the original twelve)* | Knowing what AI does well and where it fails; writing briefs and context agents can use; designing evaluations; setting a quality bar by consequence; not mistaking output for outcome |
 
 ## The individual contributor track
 
@@ -40,6 +41,12 @@ The altitude rises with each role (belief 2.8):
 | Group product manager | Guidance for the product |
 | Head of product | The people who build the product, and their direction (strategy) |
 | Director of product, chief product officer | The systems, incentives and business strategy that build the people who build the product |
+
+## Coaching influence across functions
+
+A useful development exercise is to examine a real recent decision: who contributed evidence, who had authority, whose support was needed, what dissent changed the decision, and how the team followed through. At IC level, practice purposeful involvement and evidence-based trade-offs within the team's scope. At manager level, coach teams to make decisions without unnecessary escalation and resolve dependencies beyond their boundaries. At executive level, resolve overlapping mandates, align incentives and translate product outcomes into financial consequences. These are coaching prompts, not new competency scores or a replacement for the existing jointly developed framework. Inspired by Ravi Mehta's Stakeholder Inclusion workshop; see `sources.md`.
+
+Develop AI fluency through demonstrated product decisions rather than tool familiarity alone. Individual contributors apply AI judgment to products; managers develop that capability across teams; executives establish the strategic, economic and organisational conditions for it to be exercised responsibly. Use observed work, evaluation artifacts, customer evidence and decisions changed as development evidence. Do not require every individual to master every specialist capability.
 
 ## Using it
 

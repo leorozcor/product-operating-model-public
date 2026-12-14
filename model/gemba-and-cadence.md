@@ -28,6 +28,10 @@ The team answers three questions:
 
 Over enough cycles this speeds up learning and builds trust, because the team knows it will get an answer.
 
+**The trust loop is conditional on management behaviour.** Repeated gembas may build psychological safety when teams experience leadership responding constructively to uncertainty and removing obstacles beyond team authority. Conversely, repeated disclosure without meaningful action may teach teams that speaking up is pointless or unsafe.
+
+Distinguish acknowledgement, resolution, an agreed decision to park a blocker, and repeated recurrence. Timely answers matter, but an answered blocker is not necessarily a resolved blocker. Use the existing action log to inspect this distinction rather than introducing another reporting mechanism.
+
 ## Cadence checks
 
 | Situation | Why it matters |
@@ -50,6 +54,23 @@ Demos make the product visible; gembas make the conditions of work visible. Don'
 | Output | Shared learning and product decisions | Commitments by the leaders, followed up at the next gemba |
 
 A demo every sprint does not replace a gemba: it shows the product, not what stands in the team's way. Repeated gembas where leaders follow up on what they promised build psychological safety over time, because teams see that raising a problem gets help, not judgment.
+
+**Standardise interfaces, not every internal practice.** Establish the minimum common rhythm, information standards and coordination agreements needed for teams to work effectively together. Let teams choose their internal delivery methods where these do not create material costs or risks for others.
+
+Common practices should solve an identifiable coordination, learning or governance problem. Consistency alone is not sufficient justification for imposing them.
+
+## A term calendar for discovery and delivery
+
+This term's delivery and next term's discovery run in parallel. For a 13-week term:
+
+- **Week 1:** delivery starts on the agreed OKRs.
+- **Week 2:** management's term guidance (see `strategy-cascade.md`); the PM interviews key stakeholders (sales, customer success, business leads) for problems worth understanding.
+- **Weeks 3–10:** the trio does discovery on them.
+- **Week 11:** the PM presents the five to ten most important problems, and stakeholders rank them by impact. The ranking is input, not a committed backlog: a committee in an hour can't weigh solutions, dependencies or effort.
+- **Week 12:** the team explores solutions and proposes its OKRs.
+- **Week 13:** the term review, a written document of at most six pages: backward (impact, customer change, learning) and forward (OKRs, problems, tentative plan). Management commits or asks for a rework.
+
+Spend expensive engineering analysis only on the problems most likely to be chosen.
 
 ## What a gemba is not
 

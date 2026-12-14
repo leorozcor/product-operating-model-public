@@ -53,6 +53,18 @@ Objective ─► Key results ─► Initiatives ─► Insights
    why          how we'll know    what we try      what we learned (fed back at gembas and the term review)
 ```
 
+**Outcome accountability is not mechanical performance appraisal.** OKR attainment should not be directly converted into compensation, individual performance ratings or team rankings. Evaluate the quality of decisions, evidence, execution, adaptation and contribution alongside realised outcomes and the circumstances in which they occurred.
+
+Missing an outcome is a reason to investigate, not automatic evidence of poor performance. Equally, achieving an outcome does not establish that the team's decisions caused it.
+
+## Protect strategic focus and operational health
+
+Reserve sufficient capacity for operational responsibilities, maintenance, small improvements and emerging urgent work. Make that allocation visible and adapt it to the team's actual obligations, product health and demand.
+
+Genuine incidents and material risks may override normal priorities. When unplanned work consumes more than the agreed capacity, explicitly reconsider the affected commitments rather than silently increasing workload.
+
+Repeatedly exceeding the allocation is a diagnostic signal. Investigate recurring demand, product quality, technical debt, team boundaries and stakeholder incentives.
+
 ## Check-ins
 
 Each outcome KR gets a check-in at its cadence, usually at the gemba: the current value, its evidence grade (A measured, B reported, recalled or sampled, C estimated, ? unknown), a confidence colour and one line of note. A value graded C or ? is an estimate: `bin/pom report` marks it and asks for a measurement before the term review, because no estimate is reported as an outcome. From maturity level 2, the checker warns when a measured KR's value has no grade.

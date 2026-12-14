@@ -19,6 +19,29 @@ Before introducing OKRs or changing teams, spend a few weeks learning how decisi
 - How does work get funded: as projects with a scope, date and cost, or as teams or outcome areas? When is the funding locked?
 - What happens when a team learns mid-year that a funded bet was wrong? Has anything funded been stopped, and who did it (belief 4.11)?
 
+**Are we shipping the organisation chart?**
+
+- Where must customers navigate internal organisational boundaries to complete a single job?
+- Which product dependencies correspond to team boundaries or competing mandates?
+- Do inconsistent customer experiences reflect different legitimate needs or unresolved internal decisions?
+- Do teams share accountability for the end-to-end outcome?
+- Which communication patterns would need to change to enable the desired product architecture and experience?
+- If we designed the organisation today, starting entirely from our different customers, their needs and their journeys, would we arrive at anything resembling our current structure?
+
+**Finance and portfolio governance** (beliefs 4.11–4.13, 5.7; see `finance-and-funding.md`)
+- What is actually being funded: a project, a team, a capability or a business outcome?
+- How much organisational effort is consumed by budgeting and investment approvals?
+- What decisions can teams change without requesting new funding approval?
+- Can strategically important discovery be funded without an immediate revenue forecast?
+- How are investments benefiting non-paying users evaluated?
+- Who owns actual costs, forecasts and financial assumptions?
+- Can teams access and understand their own cost base?
+- How are scarce shared capabilities allocated across competing business units?
+- Which governance requirements are accounting or regulatory necessities, and which are organisational choices?
+- When did leadership last reallocate capacity because new evidence changed the investment case?
+
+Ask for actual decisions, accounting policies and forecast revisions, not just descriptions of the intended process. Grade evidence and distinguish observed constraints from explanations.
+
 **Which layer needs coaching?** (belief 2.11)
 - Execution: can teams deliver reliably, collaborate and shorten feedback cycles? Observe actual work and impediments, not adherence to a method.
 - Product judgment: can teams explain why a bet matters, gather evidence and independently change or stop work? Ask for a recent decision and its evidence.
@@ -47,12 +70,18 @@ Before introducing OKRs or changing teams, spend a few weeks learning how decisi
 - Can each team see what customers do with its product, or only what it ships? Who owns the data, and how long does a new metric take to appear?
 - Mark teams that can't measure their outcomes as not instrumented (`maturity.md`).
 
+**Readiness as a potential leading indicator.** Distinguish organisational conditions and individual capabilities, observable decision-making behaviours, and realised customer and business outcomes. Establish a baseline and reassess the limiting conditions periodically. Treat capability assessments as diagnostic hypotheses, not proof of improved product performance. Validate them against actual decisions, changed behaviours and subsequent outcomes. Consider whether interventions address structural constraints or individual competencies. (Hypothesis.)
+
 **Capacity**
 - Roughly how much capacity goes to strategic, tactical and operational work? Is there any slack?
 
 **Teams**
 - Are the teams self-contained and cross-functional, or do most changes need three teams?
 - Are there fewer, real teams, or many nominal ones?
+
+**Preserve what already works.** Diagnose existing strengths as deliberately as weaknesses. Before introducing a new practice, establish whether an equivalent mechanism already achieves its intended purpose, even if it uses different terminology or is absent from formal documentation.
+
+Prefer strengthening or replacing an existing practice to adding a parallel ritual. Introduce a new mechanism only where there is an identifiable gap. Agree in advance what evidence would justify retaining, adapting or removing it.
 
 ## Output
 
